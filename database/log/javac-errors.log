@@ -1,0 +1,107 @@
+[2026-12-02 16:07:29] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind AssignExpr
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind AssignExpr
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: System.getLogger(name)
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: logger.isLoggable(level.level)
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: logger.log(Level.WARNING.level, msg)
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: logger.log(Level.DEBUG.level, msg)
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:08:06] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:08:06] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:08:06] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: Java11OptionalTest.class.getPackageName()
+[2026-12-02 16:08:06] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:08:06] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:08:06] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:08:06] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind ErrorExpr
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Erroneous node in tree: (ERROR)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind ErrorExpr
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Erroneous node in tree: (ERROR)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown method invocation of kind IDENTIFIER: mico()
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: obj.setId(1)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: obj.setName("Foo bar baz")
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind ErrorExpr
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Erroneous node in tree: (ERROR)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: obj.getId()
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: obj.getName()
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind ErrorExpr
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Erroneous node in tree: (ERROR)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind ErrorExpr
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Erroneous node in tree: (ERROR)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown method invocation of kind IDENTIFIER: mico()
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: obj.setId(123)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: obj.setName("Foo bar 123")
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: repr.addClassTag(AcadÃ)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind ErrorExpr
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Erroneous node in tree: (ERROR)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind ErrorExpr
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Erroneous node in tree: (ERROR)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind ErrorExpr
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Erroneous node in tree: (ERROR)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown method invocation of kind IDENTIFIER: mico()
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: obj.setId(123)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: obj.setName("Foo bar 123")
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: repr.addClassTag(AcadÃ)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind ErrorExpr
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Erroneous node in tree: (ERROR)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:09:17] [javac-extractor-13568] [ERROR] 58 errors were reported by javac.

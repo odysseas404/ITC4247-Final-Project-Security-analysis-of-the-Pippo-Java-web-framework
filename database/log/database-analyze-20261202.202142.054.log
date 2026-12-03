@@ -1,0 +1,21 @@
+[2026-12-02 20:21:42] This is codeql database analyze E:\SnakeYAML\database --format=csv --output=\temp\snakeYAML-repo-db.csv --download
+[2026-12-02 20:21:42] Log file was started late.
+[2026-12-02 20:21:42] [DETAILS] database analyze> Downloading queries...
+[2026-12-02 20:21:42] Running plumbing command: codeql pack download --format json --qlconfig-file=E:\SnakeYAML\snakeyaml\qlconfig.yml --
+[2026-12-02 20:21:42] Exception caught at top level: Missing required parameter: <scope/name[@version]|suite.qls>
+                      com.semmle.cli2.picocli.SubcommandCommon.recursivelyCheckRequiredLists(SubcommandCommon.java:647)
+                      com.semmle.cli2.picocli.SubcommandCommon.finaliseOptionsAfterPicocli(SubcommandCommon.java:629)
+                      com.semmle.cli2.picocli.SubcommandCommon.finaliseChildSubcommand(SubcommandCommon.java:617)
+                      com.semmle.cli2.picocli.PlumbingRunner.parse(PlumbingRunner.java:389)
+                      com.semmle.cli2.picocli.PlumbingRunner.run(PlumbingRunner.java:120)
+                      com.semmle.cli2.picocli.SubcommandCommon.runPlumbingInProcess(SubcommandCommon.java:202)
+                      com.semmle.cli2.database.AnalyzeCommand.downloadQueries(AnalyzeCommand.java:227)
+                      com.semmle.cli2.database.AnalyzeCommand.executeSubcommand(AnalyzeCommand.java:125)
+                      com.semmle.cli2.picocli.SubcommandCommon.lambda$executeSubcommandWithMessages$5(SubcommandCommon.java:890)
+                      com.semmle.cli2.picocli.SubcommandCommon.withCompilationMessages(SubcommandCommon.java:447)
+                      com.semmle.cli2.picocli.SubcommandCommon.executeSubcommandWithMessages(SubcommandCommon.java:888)
+                      com.semmle.cli2.picocli.SubcommandCommon.toplevelMain(SubcommandCommon.java:781)
+                      com.semmle.cli2.picocli.SubcommandCommon.call(SubcommandCommon.java:760)
+                      com.semmle.cli2.picocli.SubcommandMaker.runMain(SubcommandMaker.java:238)
+                      com.semmle.cli2.picocli.SubcommandMaker.runMain(SubcommandMaker.java:259)
+                      com.semmle.cli2.CodeQL.main(CodeQL.java:113)

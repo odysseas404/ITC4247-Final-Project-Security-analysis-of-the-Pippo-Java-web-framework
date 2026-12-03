@@ -1,0 +1,14 @@
+---
+sourceLocationPrefix: E:\SnakeYAML\snakeyaml
+baselineLinesOfCode: 38638
+unicodeNewlines: false
+columnKind: utf16
+primaryLanguage: java
+creationMetadata:
+  sha: 7b8b171c0dbfa8af665c24a63d91f2b185b8701b
+  cliVersion: 2.27.6
+  creationTime: 2026-12-02T14:05:28.667347800Z
+buildMode: none
+overlayBaseDatabase: false
+overlayDatabase: false
+finalised: true

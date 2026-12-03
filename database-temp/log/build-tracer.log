@@ -1,0 +1,121 @@
+[T 19:51:06 9424] Initializing tracer.
+[T 19:51:06 9424] Initializing tags.
+[T 19:51:07 9424] CodeQL CLI version 2.27.6
+[T 19:51:07 9424] Initializing tracer.
+[T 19:51:07 9424] Initializing tags.
+[T 19:51:07 9424] Allocated ID 29A07492000024D0_0000000000000001 (parent )
+[T 19:51:07 9424] ==== Candidate to intercept: C:\Users\Perum\Downloads\codeql-win64\codeql\tools\win64\runner.exe (18268) ====
+[T 19:51:07 9424] Lua: === Intercepted call to c:\users\perum\downloads\codeql-win64\codeql\tools\win64\runner.exe ===
+[T 19:51:07 9424] Executing the following tracer actions:
+[T 19:51:07 9424] Tracer actions:
+[T 19:51:07 9424] pre_invocations(0)
+[T 19:51:07 9424] post_invocations(0)
+[T 19:51:07 9424] trace_languages(1): [java]
+[T 19:51:07 18268] Initializing tracer.
+[T 19:51:07 18268] Initializing tags.
+[T 19:51:07 18268] ID set to 29A07492000024D0_0000000000000001 (parent root)
+[T 19:51:07 18268] Allocated ID 641764960000475C_0000000000000001 (parent 29A07492000024D0_0000000000000001)
+[T 19:51:07 18268] ==== Candidate to intercept: C:\Windows\System32\cmd.exe (8276) ====
+[T 19:51:07 18268] Lua: === Intercepted call to c:\windows\system32\cmd.exe ===
+[T 19:51:07 18268] Executing the following tracer actions:
+[T 19:51:07 18268] Tracer actions:
+[T 19:51:07 18268] pre_invocations(0)
+[T 19:51:07 18268] post_invocations(0)
+[T 19:51:07 18268] trace_languages(1): [java]
+[T 19:51:07 8276] Initializing tracer.
+[T 19:51:07 8276] Initializing tags.
+[T 19:51:07 8276] ID set to 641764960000475C_0000000000000001 (parent 29A07492000024D0_0000000000000001)
+[T 19:51:08 8276] Allocated ID 6970A9D100002054_0000000000000001 (parent 641764960000475C_0000000000000001)
+[T 19:51:08 8276] ==== Candidate to intercept: C:\Users\Perum\Downloads\codeql-win64\codeql\tools\win64\java\bin\java.exe (16208) ====
+[T 19:51:08 8276] Lua: === Intercepted call to c:\users\perum\downloads\codeql-win64\codeql\tools\win64\java\bin\java.exe ===
+[T 19:51:08 8276] Executing the following tracer actions:
+[T 19:51:08 8276] Tracer actions:
+[T 19:51:08 8276] pre_invocations(0)
+[T 19:51:08 8276] post_invocations(0)
+[T 19:51:08 8276] trace_languages(1): [java]
+[T 19:51:08 16208] Initializing tracer.
+[T 19:51:08 16208] Initializing tags.
+[T 19:51:08 16208] ID set to 6970A9D100002054_0000000000000001 (parent 641764960000475C_0000000000000001)
+[T 19:51:08 16208] Passing through -javaagent:C:\Users\Perum\Downloads\codeql-win64\codeql\java\tools\codeql-java-agent.jar=ignore-project,java,kotlin to underlying JVM.
+[T 19:51:08 16208] Passing through -Xbootclasspath/a:C:\Users\Perum\Downloads\codeql-win64\codeql\java\tools\codeql-java-agent.jar to underlying JVM.
+[T 19:51:10 16208] Intercepted JVM creation with extra hidden args: ['-javaagent:C:\Users\Perum\Downloads\codeql-win64\codeql\java\tools\codeql-java-agent.jar=ignore-project,java,kotlin' '-Xbootclasspath/a:C:\Users\Perum\Downloads\codeql-win64\codeql\java\tools\codeql-java-agent.jar' ] (result: 1, 0).
+[T 19:51:14 16208] Allocated ID AE7C0B0D00003F50_0000000000000001 (parent 6970A9D100002054_0000000000000001)
+[T 19:51:14 16208] ==== Candidate to intercept: C:\Users\Perum\Downloads\codeql-win64\codeql\tools\win64\runner.exe (17544) ====
+[T 19:51:14 16208] Lua: === Intercepted call to c:\users\perum\downloads\codeql-win64\codeql\tools\win64\runner.exe ===
+[T 19:51:14 16208] Executing the following tracer actions:
+[T 19:51:14 16208] Tracer actions:
+[T 19:51:14 16208] pre_invocations(0)
+[T 19:51:14 16208] post_invocations(0)
+[T 19:51:14 16208] trace_languages(1): [java]
+[T 19:51:14 17544] Initializing tracer.
+[T 19:51:14 17544] Initializing tags.
+[T 19:51:14 17544] ID set to AE7C0B0D00003F50_0000000000000001 (parent 6970A9D100002054_0000000000000001)
+[T 19:51:15 17544] Allocated ID 38C4C3C900004488_0000000000000001 (parent AE7C0B0D00003F50_0000000000000001)
+[T 19:51:15 17544] ==== Candidate to intercept: C:\Windows\System32\cmd.exe (10360) ====
+[T 19:51:15 17544] Lua: === Intercepted call to c:\windows\system32\cmd.exe ===
+[T 19:51:15 17544] Executing the following tracer actions:
+[T 19:51:15 17544] Tracer actions:
+[T 19:51:15 17544] pre_invocations(0)
+[T 19:51:15 17544] post_invocations(0)
+[T 19:51:15 17544] trace_languages(1): [java]
+[T 19:51:15 10360] Initializing tracer.
+[T 19:51:15 10360] Initializing tags.
+[T 19:51:15 10360] ID set to 38C4C3C900004488_0000000000000001 (parent AE7C0B0D00003F50_0000000000000001)
+[T 19:51:15 10360] Allocated ID B12330E800002878_0000000000000001 (parent 38C4C3C900004488_0000000000000001)
+[T 19:51:15 10360] ==== Candidate to intercept: C:\Windows\System32\cmd.exe (11184) ====
+[T 19:51:15 10360] Lua: === Intercepted call to c:\windows\system32\cmd.exe ===
+[T 19:51:15 10360] Executing the following tracer actions:
+[T 19:51:15 10360] Tracer actions:
+[T 19:51:15 10360] pre_invocations(0)
+[T 19:51:15 10360] post_invocations(0)
+[T 19:51:15 10360] trace_languages(1): [java]
+[T 19:51:15 11184] Initializing tracer.
+[T 19:51:15 11184] Initializing tags.
+[T 19:51:15 11184] ID set to B12330E800002878_0000000000000001 (parent 38C4C3C900004488_0000000000000001)
+[T 19:51:15 11184] Allocated ID 4DA500F500002BB0_0000000000000001 (parent B12330E800002878_0000000000000001)
+[T 19:51:16 11184] ==== Candidate to intercept: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe (4872) ====
+[T 19:51:16 11184] Lua: === Intercepted call to c:\windows\system32\windowspowershell\v1.0\powershell.exe ===
+[T 19:51:16 11184] Executing the following tracer actions:
+[T 19:51:16 11184] Tracer actions:
+[T 19:51:16 11184] pre_invocations(0)
+[T 19:51:16 11184] post_invocations(0)
+[T 19:51:16 11184] trace_languages(1): [java]
+[T 19:51:21 4872] Initializing tracer.
+[T 19:51:21 4872] Initializing tags.
+[T 19:51:21 4872] ID set to 4DA500F500002BB0_0000000000000001 (parent B12330E800002878_0000000000000001)
+[T 19:51:33 10360] Allocated ID 8306819500002878_0000000000000001 (parent 38C4C3C900004488_0000000000000001)
+[T 19:51:33 10360] ==== Candidate to intercept: C:\Program Files (x86)\Common Files\Oracle\Java\java8path_target_67360890\java.exe (18040) ====
+[T 19:51:33 10360] Lua: === Intercepted call to c:\program files (x86)\common files\oracle\java\java8path_target_67360890\java.exe ===
+[T 19:51:33 10360] Executing the following tracer actions:
+[T 19:51:33 10360] Tracer actions:
+[T 19:51:33 10360] pre_invocations(0)
+[T 19:51:33 10360] post_invocations(0)
+[T 19:51:33 10360] trace_languages(1): [java]
+[T 19:51:33 18040] Initializing tracer.
+[T 19:51:33 18040] Initializing tags.
+[T 19:51:33 18040] ID set to 8306819500002878_0000000000000001 (parent 38C4C3C900004488_0000000000000001)
+[T 19:51:34 18040] Allocated ID 1E0A5F8F00004678_0000000000000001 (parent 8306819500002878_0000000000000001)
+[T 19:51:34 18040] ==== Candidate to intercept: C:\Program Files\Java\jre1.8.0_503\bin\java.exe (7524) ====
+[T 19:51:34 18040] Lua: === Intercepted call to c:\program files\java\jre1.8.0_503\bin\java.exe ===
+[T 19:51:34 18040] Executing the following tracer actions:
+[T 19:51:34 18040] Tracer actions:
+[T 19:51:34 18040] pre_invocations(0)
+[T 19:51:34 18040] post_invocations(0)
+[T 19:51:34 18040] trace_languages(1): [java]
+[T 19:51:34 7524] Initializing tracer.
+[T 19:51:34 7524] Initializing tags.
+[T 19:51:34 7524] ID set to 1E0A5F8F00004678_0000000000000001 (parent 8306819500002878_0000000000000001)
+[T 19:51:35 7524] Passing through -javaagent:C:\Users\Perum\Downloads\codeql-win64\codeql\java\tools\codeql-java-agent.jar=ignore-project,java,kotlin to underlying JVM.
+[T 19:51:35 7524] Passing through -Xbootclasspath/a:C:\Users\Perum\Downloads\codeql-win64\codeql\java\tools\codeql-java-agent.jar to underlying JVM.
+[T 19:51:43 7524] Intercepted JVM creation with extra hidden args: ['-javaagent:C:\Users\Perum\Downloads\codeql-win64\codeql\java\tools\codeql-java-agent.jar=ignore-project,java,kotlin' '-Xbootclasspath/a:C:\Users\Perum\Downloads\codeql-win64\codeql\java\tools\codeql-java-agent.jar' ] (result: 1, 0).
+[T 19:53:29 10360] Allocated ID EDAA86D200002878_0000000000000001 (parent 38C4C3C900004488_0000000000000001)
+[T 19:53:30 10360] ==== Candidate to intercept: C:\Windows\System32\cmd.exe (15304) ====
+[T 19:53:30 10360] Lua: === Intercepted call to c:\windows\system32\cmd.exe ===
+[T 19:53:30 10360] Executing the following tracer actions:
+[T 19:53:30 10360] Tracer actions:
+[T 19:53:30 10360] pre_invocations(0)
+[T 19:53:30 10360] post_invocations(0)
+[T 19:53:30 10360] trace_languages(1): [java]
+[T 19:53:30 15304] Initializing tracer.
+[T 19:53:30 15304] Initializing tags.
+[T 19:53:30 15304] ID set to EDAA86D200002878_0000000000000001 (parent 38C4C3C900004488_0000000000000001)

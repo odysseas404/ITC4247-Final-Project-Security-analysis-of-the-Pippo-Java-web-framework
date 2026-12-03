@@ -1,0 +1,224 @@
+[2026-12-02 16:06:09] [javac-output-13568] warning: [options] source value 8 is obsolete and will be removed in a future release
+[2026-12-02 16:06:09] [javac-output-13568] warning: [options] target value 8 is obsolete and will be removed in a future release
+[2026-12-02 16:06:09] [javac-output-13568] warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\scanner\ScannerImpl.java:1389: error: unmappable character (0x9D) for encoding windows-1252
+[2026-12-02 16:06:15] [javac-output-13568]    * @see <a href="http://www.yaml.org/spec/1.1/#id895631">7.1.1. â€œYAMLâ€? Directive</a>
+[2026-12-02 16:06:15] [javac-output-13568]                                                                            ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\scanner\ScannerImpl.java:1423: error: unmappable character (0x9D) for encoding windows-1252
+[2026-12-02 16:06:15] [javac-output-13568]    * @see <a href="http://www.yaml.org/spec/1.1/#id896044">7.1.2. â€œTAGâ€? Directive</a>
+[2026-12-02 16:06:15] [javac-output-13568]                                                                           ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java11\org\yaml\snakeyaml\issues\issue1065\CodeLimitTest.java:28: error: unmappable character (0x8F) for encoding windows-1252
+[2026-12-02 16:06:15] [javac-output-13568]     String sdoc = "document: doc length <> code point size due to these chars ðŸŽ‰ðŸš€ðŸ‘€â˜€ï¸?\n";
+[2026-12-02 16:06:15] [javac-output-13568]                                                                                                ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\emitter\EmitterTest.java:146: error: unmappable character (0x8D) for encoding windows-1252
+[2026-12-02 16:06:15] [javac-output-13568]     String expected = "! \"ðŸ?”\\ud83c\"";
+[2026-12-02 16:06:15] [javac-output-13568]                              ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue544\DoubleQuoteTest.java:34: error: unmappable character (0x90) for encoding windows-1252
+[2026-12-02 16:06:15] [javac-output-13568]     String content = "ðŸ”?This process is simple and secure.";
+[2026-12-02 16:06:15] [javac-output-13568]                          ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue544\DoubleQuoteTest.java:71: error: unmappable character (0x90) for encoding windows-1252
+[2026-12-02 16:06:15] [javac-output-13568]     String expectedOutput = "double_quoted: \"ðŸ”?This process is simple and secure.\"\n"
+[2026-12-02 16:06:15] [javac-output-13568]                                                  ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue544\DoubleQuoteTest.java:72: error: unmappable character (0x90) for encoding windows-1252
+[2026-12-02 16:06:15] [javac-output-13568]         + "single_quoted: 'ðŸ”?This process is simple and secure.'\n";
+[2026-12-02 16:06:15] [javac-output-13568]                               ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue544\DoubleQuoteTest.java:92: error: unmappable character (0x90) for encoding windows-1252
+[2026-12-02 16:06:15] [javac-output-13568]     String expectedOutput = "double_quoted: \"ðŸ”?This process is simple and secure.\"\n"
+[2026-12-02 16:06:15] [javac-output-13568]                                                  ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue544\DoubleQuoteTest.java:93: error: unmappable character (0x90) for encoding windows-1252
+[2026-12-02 16:06:15] [javac-output-13568]         + "single_quoted: 'ðŸ”?This process is simple and secure.'\n";
+[2026-12-02 16:06:15] [javac-output-13568]                               ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:28: error: illegal character: '\u00a9'
+[2026-12-02 16:06:15] [javac-output-13568]     AcadÃ©mico obj = new AcadÃ©mico();
+[2026-12-02 16:06:15] [javac-output-13568]          ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:28: error: not a statement
+[2026-12-02 16:06:15] [javac-output-13568]     AcadÃ©mico obj = new AcadÃ©mico();
+[2026-12-02 16:06:15] [javac-output-13568]     ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:28: error: illegal character: '\u00a9'
+[2026-12-02 16:06:15] [javac-output-13568]     AcadÃ©mico obj = new AcadÃ©mico();
+[2026-12-02 16:06:15] [javac-output-13568]                               ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:38: error: illegal character: '\u00a9'
+[2026-12-02 16:06:15] [javac-output-13568]     AcadÃ©mico obj = yaml.load(PREFIX + "Acad%C3%A9mico {id: 3, name: Foo bar}");
+[2026-12-02 16:06:15] [javac-output-13568]          ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:38: error: not a statement
+[2026-12-02 16:06:15] [javac-output-13568]     AcadÃ©mico obj = yaml.load(PREFIX + "Acad%C3%A9mico {id: 3, name: Foo bar}");
+[2026-12-02 16:06:15] [javac-output-13568]     ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:58: error: illegal character: '\u00a9'
+[2026-12-02 16:06:15] [javac-output-13568]   public static class AcadÃ©mico {
+[2026-12-02 16:06:15] [javac-output-13568]                            ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:81: error: illegal character: '\u00a9'
+[2026-12-02 16:06:15] [javac-output-13568]     AcadÃ©mico obj = new AcadÃ©mico();
+[2026-12-02 16:06:15] [javac-output-13568]          ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:81: error: not a statement
+[2026-12-02 16:06:15] [javac-output-13568]     AcadÃ©mico obj = new AcadÃ©mico();
+[2026-12-02 16:06:15] [javac-output-13568]     ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:81: error: illegal character: '\u00a9'
+[2026-12-02 16:06:15] [javac-output-13568]     AcadÃ©mico obj = new AcadÃ©mico();
+[2026-12-02 16:06:15] [javac-output-13568]                               ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:85: error: illegal character: '\u00a9'
+[2026-12-02 16:06:15] [javac-output-13568]     repr.addClassTag(AcadÃ©mico.class, new Tag("!foo"));
+[2026-12-02 16:06:15] [javac-output-13568]                           ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:85: error: not a statement
+[2026-12-02 16:06:15] [javac-output-13568]     repr.addClassTag(AcadÃ©mico.class, new Tag("!foo"));
+[2026-12-02 16:06:15] [javac-output-13568]                                ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:85: error: ';' expected
+[2026-12-02 16:06:15] [javac-output-13568]     repr.addClassTag(AcadÃ©mico.class, new Tag("!foo"));
+[2026-12-02 16:06:15] [javac-output-13568]                                      ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:85: error: ';' expected
+[2026-12-02 16:06:15] [javac-output-13568]     repr.addClassTag(AcadÃ©mico.class, new Tag("!foo"));
+[2026-12-02 16:06:15] [javac-output-13568]                                                       ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:92: error: illegal character: '\u00a9'
+[2026-12-02 16:06:15] [javac-output-13568]     AcadÃ©mico obj = new AcadÃ©mico();
+[2026-12-02 16:06:15] [javac-output-13568]          ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:92: error: not a statement
+[2026-12-02 16:06:15] [javac-output-13568]     AcadÃ©mico obj = new AcadÃ©mico();
+[2026-12-02 16:06:15] [javac-output-13568]     ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:92: error: illegal character: '\u00a9'
+[2026-12-02 16:06:15] [javac-output-13568]     AcadÃ©mico obj = new AcadÃ©mico();
+[2026-12-02 16:06:15] [javac-output-13568]                               ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:96: error: illegal character: '\u00a9'
+[2026-12-02 16:06:15] [javac-output-13568]     repr.addClassTag(AcadÃ©mico.class, new Tag("!AcadÃ©mico"));
+[2026-12-02 16:06:15] [javac-output-13568]                           ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:96: error: not a statement
+[2026-12-02 16:06:15] [javac-output-13568]     repr.addClassTag(AcadÃ©mico.class, new Tag("!AcadÃ©mico"));
+[2026-12-02 16:06:15] [javac-output-13568]                                ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:96: error: ';' expected
+[2026-12-02 16:06:15] [javac-output-13568]     repr.addClassTag(AcadÃ©mico.class, new Tag("!AcadÃ©mico"));
+[2026-12-02 16:06:15] [javac-output-13568]                                      ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:96: error: ';' expected
+[2026-12-02 16:06:15] [javac-output-13568]     repr.addClassTag(AcadÃ©mico.class, new Tag("!AcadÃ©mico"));
+[2026-12-02 16:06:15] [javac-output-13568]                                                              ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue68\NonAsciiCharacterTest.java:59: error: unmappable character (0x81) for encoding windows-1252
+[2026-12-02 16:06:15] [javac-output-13568]     assertEquals("Ð˜ Ð¶Ð¸Ñ‚ÑŒ Ñ‚Ð¾Ñ€Ð¾Ð¿Ð¸Ñ‚Ñ?Ñ? Ð¸ Ñ‡ÑƒÐ²Ñ?Ñ‚Ð²Ð¾Ð²Ð°Ñ‚ÑŒ Ñ?Ð¿ÐµÑˆÐ¸Ñ‚...", text);
+[2026-12-02 16:06:15] [javac-output-13568]                                              ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue68\NonAsciiCharacterTest.java:59: error: unmappable character (0x8F) for encoding windows-1252
+[2026-12-02 16:06:15] [javac-output-13568]     assertEquals("Ð˜ Ð¶Ð¸Ñ‚ÑŒ Ñ‚Ð¾Ñ€Ð¾Ð¿Ð¸Ñ‚Ñ?Ñ? Ð¸ Ñ‡ÑƒÐ²Ñ?Ñ‚Ð²Ð¾Ð²Ð°Ñ‚ÑŒ Ñ?Ð¿ÐµÑˆÐ¸Ñ‚...", text);
+[2026-12-02 16:06:15] [javac-output-13568]                                                ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue68\NonAsciiCharacterTest.java:59: error: unmappable character (0x81) for encoding windows-1252
+[2026-12-02 16:06:15] [javac-output-13568]     assertEquals("Ð˜ Ð¶Ð¸Ñ‚ÑŒ Ñ‚Ð¾Ñ€Ð¾Ð¿Ð¸Ñ‚Ñ?Ñ? Ð¸ Ñ‡ÑƒÐ²Ñ?Ñ‚Ð²Ð¾Ð²Ð°Ñ‚ÑŒ Ñ?Ð¿ÐµÑˆÐ¸Ñ‚...", text);
+[2026-12-02 16:06:15] [javac-output-13568]                                                            ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue68\NonAsciiCharacterTest.java:59: error: unmappable character (0x81) for encoding windows-1252
+[2026-12-02 16:06:15] [javac-output-13568]     assertEquals("Ð˜ Ð¶Ð¸Ñ‚ÑŒ Ñ‚Ð¾Ñ€Ð¾Ð¿Ð¸Ñ‚Ñ?Ñ? Ð¸ Ñ‡ÑƒÐ²Ñ?Ñ‚Ð²Ð¾Ð²Ð°Ñ‚ÑŒ Ñ?Ð¿ÐµÑˆÐ¸Ñ‚...", text);
+[2026-12-02 16:06:15] [javac-output-13568]                                                                             ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue68\NonAsciiCharacterTest.java:70: error: unmappable character (0x81) for encoding windows-1252
+[2026-12-02 16:06:15] [javac-output-13568]     assertEquals("Ð˜ Ð¶Ð¸Ñ‚ÑŒ Ñ‚Ð¾Ñ€Ð¾Ð¿Ð¸Ñ‚Ñ?Ñ? Ð¸ Ñ‡ÑƒÐ²Ñ?Ñ‚Ð²Ð¾Ð²Ð°Ñ‚ÑŒ Ñ?Ð¿ÐµÑˆÐ¸Ñ‚...", text);
+[2026-12-02 16:06:15] [javac-output-13568]                                              ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue68\NonAsciiCharacterTest.java:70: error: unmappable character (0x8F) for encoding windows-1252
+[2026-12-02 16:06:15] [javac-output-13568]     assertEquals("Ð˜ Ð¶Ð¸Ñ‚ÑŒ Ñ‚Ð¾Ñ€Ð¾Ð¿Ð¸Ñ‚Ñ?Ñ? Ð¸ Ñ‡ÑƒÐ²Ñ?Ñ‚Ð²Ð¾Ð²Ð°Ñ‚ÑŒ Ñ?Ð¿ÐµÑˆÐ¸Ñ‚...", text);
+[2026-12-02 16:06:15] [javac-output-13568]                                                ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue68\NonAsciiCharacterTest.java:70: error: unmappable character (0x81) for encoding windows-1252
+[2026-12-02 16:06:15] [javac-output-13568]     assertEquals("Ð˜ Ð¶Ð¸Ñ‚ÑŒ Ñ‚Ð¾Ñ€Ð¾Ð¿Ð¸Ñ‚Ñ?Ñ? Ð¸ Ñ‡ÑƒÐ²Ñ?Ñ‚Ð²Ð¾Ð²Ð°Ñ‚ÑŒ Ñ?Ð¿ÐµÑˆÐ¸Ñ‚...", text);
+[2026-12-02 16:06:15] [javac-output-13568]                                                            ^
+[2026-12-02 16:06:15] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue68\NonAsciiCharacterTest.java:70: error: unmappable character (0x81) for encoding windows-1252
+[2026-12-02 16:06:15] [javac-output-13568]     assertEquals("Ð˜ Ð¶Ð¸Ñ‚ÑŒ Ñ‚Ð¾Ñ€Ð¾Ð¿Ð¸Ñ‚Ñ?Ñ? Ð¸ Ñ‡ÑƒÐ²Ñ?Ñ‚Ð²Ð¾Ð²Ð°Ñ‚ÑŒ Ñ?Ð¿ÐµÑˆÐ¸Ñ‚...", text);
+[2026-12-02 16:06:15] [javac-output-13568]                                                                             ^
+[2026-12-02 16:07:27] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\main\java9\org\yaml\snakeyaml\internal\Logger.java:25: error: cannot find symbol
+[2026-12-02 16:07:27] [javac-output-13568]   private final System.Logger logger;
+[2026-12-02 16:07:27] [javac-output-13568]                       ^
+[2026-12-02 16:07:27] [javac-output-13568]   symbol:   class Logger
+[2026-12-02 16:07:27] [javac-output-13568]   location: class System
+[2026-12-02 16:07:27] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\main\java9\org\yaml\snakeyaml\internal\Logger.java:20: error: cannot find symbol
+[2026-12-02 16:07:27] [javac-output-13568]     private final System.Logger.Level level;
+[2026-12-02 16:07:27] [javac-output-13568]                         ^
+[2026-12-02 16:07:27] [javac-output-13568]   symbol:   class Logger
+[2026-12-02 16:07:27] [javac-output-13568]   location: class System
+[2026-12-02 16:07:27] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\main\java9\org\yaml\snakeyaml\internal\Logger.java:21: error: cannot find symbol
+[2026-12-02 16:07:27] [javac-output-13568]     Level(System.Logger.Level level) {
+[2026-12-02 16:07:27] [javac-output-13568]                 ^
+[2026-12-02 16:07:27] [javac-output-13568]   symbol:   class Logger
+[2026-12-02 16:07:27] [javac-output-13568]   location: class System
+[2026-12-02 16:07:27] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java11\org\yaml\snakeyaml\issues\issue310\Java11OptionalTest.java:19: error: cannot find symbol
+[2026-12-02 16:07:27] [javac-output-13568] import java.lang.reflect.InaccessibleObjectException;
+[2026-12-02 16:07:27] [javac-output-13568]                         ^
+[2026-12-02 16:07:27] [javac-output-13568]   symbol:   class InaccessibleObjectException
+[2026-12-02 16:07:27] [javac-output-13568]   location: package java.lang.reflect
+[2026-12-02 16:07:28] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\main\java9\org\yaml\snakeyaml\internal\Logger.java:18: error: cannot find symbol
+[2026-12-02 16:07:28] [javac-output-13568]     WARNING(System.Logger.Level.WARNING), DEBUG(System.Logger.Level.DEBUG);
+[2026-12-02 16:07:28] [javac-output-13568]                   ^
+[2026-12-02 16:07:28] [javac-output-13568]   symbol:   variable Logger
+[2026-12-02 16:07:28] [javac-output-13568]   location: class System
+[2026-12-02 16:07:28] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\main\java9\org\yaml\snakeyaml\internal\Logger.java:18: error: cannot find symbol
+[2026-12-02 16:07:28] [javac-output-13568]     WARNING(System.Logger.Level.WARNING), DEBUG(System.Logger.Level.DEBUG);
+[2026-12-02 16:07:28] [javac-output-13568]                                                       ^
+[2026-12-02 16:07:28] [javac-output-13568]   symbol:   variable Logger
+[2026-12-02 16:07:28] [javac-output-13568]   location: class System
+[2026-12-02 16:07:28] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\main\java9\org\yaml\snakeyaml\internal\Logger.java:27: error: cannot find symbol
+[2026-12-02 16:07:28] [javac-output-13568]     this.logger = System.getLogger(name);
+[2026-12-02 16:07:28] [javac-output-13568]                         ^
+[2026-12-02 16:07:28] [javac-output-13568]   symbol:   method getLogger(String)
+[2026-12-02 16:07:28] [javac-output-13568]   location: class System
+[2026-12-02 16:08:06] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java11\org\yaml\snakeyaml\issues\issue310\Java11OptionalTest.java:31: error: cannot find symbol
+[2026-12-02 16:08:06] [javac-output-13568]   private static final Logger log = Logger.getLogger(Java11OptionalTest.class.getPackageName());
+[2026-12-02 16:08:06] [javac-output-13568]                                                                              ^
+[2026-12-02 16:08:06] [javac-output-13568]   symbol:   method getPackageName()
+[2026-12-02 16:08:06] [javac-output-13568]   location: variable class of type Class<Java11OptionalTest>
+[2026-12-02 16:08:06] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java11\org\yaml\snakeyaml\issues\issue310\Java11OptionalTest.java:41: error: cannot find symbol
+[2026-12-02 16:08:06] [javac-output-13568]     } catch (InaccessibleObjectException | ReflectiveOperationException | SecurityException e) {
+[2026-12-02 16:08:06] [javac-output-13568]              ^
+[2026-12-02 16:08:06] [javac-output-13568]   symbol:   class InaccessibleObjectException
+[2026-12-02 16:08:06] [javac-output-13568]   location: class Java11OptionalTest
+[2026-12-02 16:08:06] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java11\org\yaml\snakeyaml\issues\issue310\Java11OptionalTest.java:54: error: cannot find symbol
+[2026-12-02 16:08:06] [javac-output-13568]           new DeepThrowableCauseMatcher(instanceOf(InaccessibleObjectException.class)));
+[2026-12-02 16:08:06] [javac-output-13568]                                                    ^
+[2026-12-02 16:08:06] [javac-output-13568]   symbol:   class InaccessibleObjectException
+[2026-12-02 16:08:06] [javac-output-13568]   location: class Java11OptionalTest
+[2026-12-02 16:08:51] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue307\OrderTest.java:97: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+[2026-12-02 16:08:51] [javac-output-13568]           invoke = (Integer) method.invoke(annotation, null);
+[2026-12-02 16:08:51] [javac-output-13568]                                                        ^
+[2026-12-02 16:08:51] [javac-output-13568]   cast to Object for a varargs call
+[2026-12-02 16:08:51] [javac-output-13568]   cast to Object[] for a non-varargs call and to suppress this warning
+[2026-12-02 16:09:01] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:28: error: cannot find symbol
+[2026-12-02 16:09:01] [javac-output-13568]     AcadÃ©mico obj = new AcadÃ©mico();
+[2026-12-02 16:09:01] [javac-output-13568]           ^
+[2026-12-02 16:09:01] [javac-output-13568]   symbol:   class mico
+[2026-12-02 16:09:01] [javac-output-13568]   location: class NonAsciiCharsInClassNameTest
+[2026-12-02 16:09:01] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:28: error: cannot find symbol
+[2026-12-02 16:09:01] [javac-output-13568]     AcadÃ©mico obj = new AcadÃ©mico();
+[2026-12-02 16:09:01] [javac-output-13568]                                ^
+[2026-12-02 16:09:01] [javac-output-13568]   symbol:   method mico()
+[2026-12-02 16:09:01] [javac-output-13568]   location: class NonAsciiCharsInClassNameTest
+[2026-12-02 16:09:01] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:38: error: cannot find symbol
+[2026-12-02 16:09:01] [javac-output-13568]     AcadÃ©mico obj = yaml.load(PREFIX + "Acad%C3%A9mico {id: 3, name: Foo bar}");
+[2026-12-02 16:09:01] [javac-output-13568]           ^
+[2026-12-02 16:09:01] [javac-output-13568]   symbol:   class mico
+[2026-12-02 16:09:01] [javac-output-13568]   location: class NonAsciiCharsInClassNameTest
+[2026-12-02 16:09:01] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:81: error: cannot find symbol
+[2026-12-02 16:09:01] [javac-output-13568]     AcadÃ©mico obj = new AcadÃ©mico();
+[2026-12-02 16:09:01] [javac-output-13568]           ^
+[2026-12-02 16:09:01] [javac-output-13568]   symbol:   class mico
+[2026-12-02 16:09:01] [javac-output-13568]   location: class NonAsciiCharsInClassNameTest
+[2026-12-02 16:09:01] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:81: error: cannot find symbol
+[2026-12-02 16:09:01] [javac-output-13568]     AcadÃ©mico obj = new AcadÃ©mico();
+[2026-12-02 16:09:01] [javac-output-13568]                                ^
+[2026-12-02 16:09:01] [javac-output-13568]   symbol:   method mico()
+[2026-12-02 16:09:01] [javac-output-13568]   location: class NonAsciiCharsInClassNameTest
+[2026-12-02 16:09:01] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:85: error: cannot find symbol
+[2026-12-02 16:09:01] [javac-output-13568]     repr.addClassTag(AcadÃ©mico.class, new Tag("!foo"));
+[2026-12-02 16:09:01] [javac-output-13568]                      ^
+[2026-12-02 16:09:01] [javac-output-13568]   symbol:   variable AcadÃ
+[2026-12-02 16:09:01] [javac-output-13568]   location: class NonAsciiCharsInClassNameTest
+[2026-12-02 16:09:01] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:85: error: cannot find symbol
+[2026-12-02 16:09:01] [javac-output-13568]     repr.addClassTag(AcadÃ©mico.class, new Tag("!foo"));
+[2026-12-02 16:09:01] [javac-output-13568]                            ^
+[2026-12-02 16:09:01] [javac-output-13568]   symbol:   class mico
+[2026-12-02 16:09:01] [javac-output-13568]   location: class NonAsciiCharsInClassNameTest
+[2026-12-02 16:09:01] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:92: error: cannot find symbol
+[2026-12-02 16:09:01] [javac-output-13568]     AcadÃ©mico obj = new AcadÃ©mico();
+[2026-12-02 16:09:01] [javac-output-13568]           ^
+[2026-12-02 16:09:01] [javac-output-13568]   symbol:   class mico
+[2026-12-02 16:09:01] [javac-output-13568]   location: class NonAsciiCharsInClassNameTest
+[2026-12-02 16:09:01] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:92: error: cannot find symbol
+[2026-12-02 16:09:01] [javac-output-13568]     AcadÃ©mico obj = new AcadÃ©mico();
+[2026-12-02 16:09:01] [javac-output-13568]                                ^
+[2026-12-02 16:09:01] [javac-output-13568]   symbol:   method mico()
+[2026-12-02 16:09:01] [javac-output-13568]   location: class NonAsciiCharsInClassNameTest
+[2026-12-02 16:09:01] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:96: error: cannot find symbol
+[2026-12-02 16:09:01] [javac-output-13568]     repr.addClassTag(AcadÃ©mico.class, new Tag("!AcadÃ©mico"));
+[2026-12-02 16:09:01] [javac-output-13568]                      ^
+[2026-12-02 16:09:01] [javac-output-13568]   symbol:   variable AcadÃ
+[2026-12-02 16:09:01] [javac-output-13568]   location: class NonAsciiCharsInClassNameTest
+[2026-12-02 16:09:01] [javac-output-13568] E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java:96: error: cannot find symbol
+[2026-12-02 16:09:01] [javac-output-13568]     repr.addClassTag(AcadÃ©mico.class, new Tag("!AcadÃ©mico"));
+[2026-12-02 16:09:01] [javac-output-13568]                            ^
+[2026-12-02 16:09:01] [javac-output-13568]   symbol:   class mico
+[2026-12-02 16:09:01] [javac-output-13568]   location: class NonAsciiCharsInClassNameTest

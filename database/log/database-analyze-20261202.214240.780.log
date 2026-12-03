@@ -1,0 +1,22 @@
+[2026-12-02 21:42:40] This is codeql database analyze E:\SnakeYAML\database C:\Users\Perum\.codeql\packages\codeql\java-queries\1.12.2\experimental\Security\CWE --format=csv --output=snakeYAML-repo-db.csv --ram=4096
+[2026-12-02 21:42:40] Log file was started late.
+[2026-12-02 21:42:40] [PROGRESS] database analyze> Running queries.
+[2026-12-02 21:42:40] Running plumbing command: codeql database run-queries --evaluator-log-level=5 --ram=4096 --warnings=show --qlconfig-file=E:\SnakeYAML\snakeyaml\qlconfig.yml --dynamic-join-order-mode=none --no-rerun -- E:\SnakeYAML\database C:\Users\Perum\.codeql\packages\codeql\java-queries\1.12.2\experimental\Security\CWE
+[2026-12-02 21:42:40] Calling plumbing command: codeql resolve ram --dataset=E:\SnakeYAML\database\db-java --ram=4096 --format=json
+[2026-12-02 21:42:40] Plumbing command codeql resolve ram completed:
+                      [
+                        "-J-Xmx1800M",
+                        "--off-heap-ram=1389"
+                      ]
+[2026-12-02 21:42:41] Spawning plumbing command: execute queries -J-Xmx1800M --off-heap-ram=1389 --verbosity=progress --logdir=E:\SnakeYAML\database\log --evaluator-log-level=5 --warnings=show --qlconfig-file=E:\SnakeYAML\snakeyaml\qlconfig.yml --dynamic-join-order-mode=none --no-rerun --output=E:\SnakeYAML\database\results -- E:\SnakeYAML\database\db-java C:\Users\Perum\.codeql\packages\codeql\java-queries\1.12.2\experimental\Security\CWE
+[2026-12-02 21:43:55] Plumbing command codeql execute queries terminated with status 0.
+[2026-12-02 21:43:55] Plumbing command codeql database run-queries completed with status 0.
+[2026-12-02 21:43:55] [PROGRESS] database analyze> Interpreting results.
+[2026-12-02 21:43:55] Calling plumbing command: codeql resolve ram --ram=4096 --off-heap-ram=0 --format=json
+[2026-12-02 21:43:55] Plumbing command codeql resolve ram completed:
+                      [
+                        "-J-Xmx2874M"
+                      ]
+[2026-12-02 21:43:55] Spawning plumbing command: database interpret-results -J-Xmx2874M --verbosity=progress --logdir=E:\SnakeYAML\database\log --format=csv -o=E:\SnakeYAML\snakeyaml\snakeYAML-repo-db.csv --max-paths=4 --csv-location-format=line-column --print-diagnostics-summary --print-metrics-summary --qlconfig-file=E:\SnakeYAML\snakeyaml\qlconfig.yml -- E:\SnakeYAML\database C:\Users\Perum\.codeql\packages\codeql\java-queries\1.12.2\experimental\Security\CWE
+[2026-12-02 21:44:05] Plumbing command codeql database interpret-results terminated with status 0.
+[2026-12-02 21:44:05] Exiting with code 0

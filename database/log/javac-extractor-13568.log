@@ -1,0 +1,854 @@
+[2026-12-02 16:06:05] [javac-extractor-13568] Starting extraction for:
+                                              sun.java.command=com.semmle.extractor.java.JavaExtractor --jdk-version -1 --javac-args @@@E:\SnakeYAML\database\log\ext\javac.args
+                                              user.dir=E:\SnakeYAML\snakeyaml
+[2026-12-02 16:06:05] [javac-extractor-13568] Compilation name E:/SnakeYAML/database/trap/java/diagnostics/diagnostic.trap.gz
+[2026-12-02 16:06:05] [javac-extractor-13568] Annotation processors enabled, and lombok usage detected in file: E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\env\ApplicationProperties.java
+[2026-12-02 16:06:05] [javac-extractor-13568] Annotation processors enabled, and lombok usage detected in file: E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue387\YamlExecuteProcessContextTest.java
+[2026-12-02 16:06:17] [javac-extractor-13568] File SimpleFileObject[E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\internal\Logger.java] would define a duplicate class org.yaml.snakeyaml.internal.Logger; dropping.
+[2026-12-02 16:06:19] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/junit/junit/4.13.2/junit-4.13.2.jar
+[2026-12-02 16:06:19] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.18.1/jackson-dataformat-yaml-2.18.1.jar
+[2026-12-02 16:06:19] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/joda-time/joda-time/2.11.1/joda-time-2.11.1.jar
+[2026-12-02 16:06:19] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/org/apache/velocity/velocity-engine-core/2.3/velocity-engine-core-2.3.jar
+[2026-12-02 16:06:19] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/org/openjdk/jmh/jmh-core/1.36/jmh-core-1.36.jar
+[2026-12-02 16:06:19] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/org/openjdk/jmh/jmh-generator-annprocess/1.36/jmh-generator-annprocess-1.36.jar
+[2026-12-02 16:06:19] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar
+[2026-12-02 16:06:19] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar
+[2026-12-02 16:06:19] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.11/commons-lang3-3.11.jar
+[2026-12-02 16:06:19] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/org/apache/commons/commons-math3/3.2/commons-math3-3.2.jar
+[2026-12-02 16:06:19] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.18.1/jackson-core-2.18.1.jar
+[2026-12-02 16:06:19] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.18.1/jackson-databind-2.18.1.jar
+[2026-12-02 16:06:19] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/1.7.30/slf4j-api-1.7.30.jar
+[2026-12-02 16:06:19] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar
+[2026-12-02 16:06:19] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.18.1/jackson-annotations-2.18.1.jar
+[2026-12-02 16:06:22] [javac-extractor-13568] Added 15 classpath entries inferred from build files
+[2026-12-02 16:06:58] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/org/yaml/snakeyaml/2.0/snakeyaml-2.0.jar
+[2026-12-02 16:07:07] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/pl/droidsonroids/yaml/snakeyaml/1.18.2/snakeyaml-1.18.2.jar
+[2026-12-02 16:07:07] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/com/github/steveice10/openclassicapi/1.0/openclassicapi-1.0.jar
+[2026-12-02 16:07:08] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/be/cylab/snakeyaml/1.25.1/snakeyaml-1.25.1.jar
+[2026-12-02 16:07:09] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/biz/source_code/base64coder/2010-12-19/base64coder-2010-12-19.jar
+[2026-12-02 16:07:10] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/com/flowtick/graphs-examples_sjs1_2.12/0.9.0/graphs-examples_sjs1_2.12-0.9.0.jar
+[2026-12-02 16:07:10] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/com/google/caliper/caliper-examples/1.0-beta-3/caliper-examples-1.0-beta-3.jar
+[2026-12-02 16:07:10] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/org/testifyproject/examples/example-junit-jersey-systemtest/1.0.0/example-junit-jersey-systemtest-1.0.0.jar
+[2026-12-02 16:07:10] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/org/testifyproject/examples/example-junit-guice-integrationtest/1.0.0/example-junit-guice-integrationtest-1.0.0.jar
+[2026-12-02 16:07:10] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/org/testifyproject/examples/example-junit-spring-integrationtest/1.0.0/example-junit-spring-integrationtest-1.0.0.jar
+[2026-12-02 16:07:10] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/org/testifyproject/examples/example-junit-springboot-systemtest/1.0.0/example-junit-springboot-systemtest-1.0.0.jar
+[2026-12-02 16:07:10] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/org/swixml/swixml-examples-showcase/2.6.20130530/swixml-examples-showcase-2.6.20130530.jar
+[2026-12-02 16:07:10] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/it/unibo/apice/scafiteam/scafi-demos_2.11/0.1.0/scafi-demos_2.11-0.1.0.jar
+[2026-12-02 16:07:10] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/io/hoplin/hoplin-examples/1.1.5/hoplin-examples-1.1.5.jar
+[2026-12-02 16:07:10] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/com/github/housepower/examples/2.4.4/examples-2.4.4.jar
+[2026-12-02 16:07:10] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/com/bring/bring-api-examples/1.0.8/bring-api-examples-1.0.8.jar
+[2026-12-02 16:07:10] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/ch/qos/logback/audit-examples/0.6/audit-examples-0.6.jar
+[2026-12-02 16:07:10] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/io/github/er1c/examples_2.12/0.9.5/examples_2.12-0.9.5.jar
+[2026-12-02 16:07:10] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/org/testifyproject/examples/example-junit-grpc-systemtest/1.0.0/example-junit-grpc-systemtest-1.0.0.jar
+[2026-12-02 16:07:10] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/com/github/max-leuthaeuser/roledispatch_2.11/0.4/roledispatch_2.11-0.4.jar
+[2026-12-02 16:07:10] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/io/smallrye/stork/stork-doc/2.3.0/stork-doc-2.3.0.jar
+[2026-12-02 16:07:10] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/com/github/2captcha/2captcha-java/1.1.0/2captcha-java-1.1.0.jar
+[2026-12-02 16:07:10] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/io/smallrye/stork/smallrye-doc/1.1.0/smallrye-doc-1.1.0.jar
+[2026-12-02 16:07:10] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/io/github/sebivenlo/sebitesthelpers/2.0.0/sebitesthelpers-2.0.0.jar
+[2026-12-02 16:07:10] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/de/lenabrueder/context-aware-logging-macros_2.12/0.3/context-aware-logging-macros_2.12-0.3.jar
+[2026-12-02 16:07:10] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/de/labathome/FortranNamelist/2.0.0/FortranNamelist-2.0.0.jar
+[2026-12-02 16:07:10] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/de/labathome/BinaryTimeseries/2.0.0/BinaryTimeseries-2.0.0.jar
+[2026-12-02 16:07:10] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/net/postgis/postgis-jdbc-java2d/2.5.1/postgis-jdbc-java2d-2.5.1.jar
+[2026-12-02 16:07:10] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/net/wushilin/permutation-and-combination/1.0.0/permutation-and-combination-1.0.0.jar
+[2026-12-02 16:07:10] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/com/github/kidsoncoffee/cheesecakes-example/1.0.4/cheesecakes-example-1.0.4-tests.jar
+[2026-12-02 16:07:10] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/dev/marksman/composable-random/0.3.1/composable-random-0.3.1-tests.jar
+[2026-12-02 16:07:21] [javac-extractor-13568] Annotation processor class 'lombok.launch.AnnotationProcessorHider$AnnotationProcessor' initialized.
+[2026-12-02 16:07:24] [javac-extractor-13568] Annotation processor class 'lombok.launch.AnnotationProcessorHider$ClaimingProcessor' initialized.
+[2026-12-02 16:07:28] [javac-extractor-13568] 660 files will be passed to the attrib/flow phase
+[2026-12-02 16:07:29] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java9\org\yaml\snakeyaml\internal\Logger.java
+[2026-12-02 16:07:29] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind AssignExpr
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind AssignExpr
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: System.getLogger(name)
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: logger.isLoggable(level.level)
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: logger.log(Level.WARNING.level, msg)
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: logger.log(Level.DEBUG.level, msg)
+[2026-12-02 16:07:30] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:07:44] [javac-extractor-13568] Processing JAR file: C:/Program Files/Java/jre1.8.0_503/lib/rt.jar
+[2026-12-02 16:07:45] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\comments\CommentEventsCollector.java
+[2026-12-02 16:07:45] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\comments\CommentLine.java
+[2026-12-02 16:07:45] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\events\Event.java
+[2026-12-02 16:07:45] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\comments\CommentType.java
+[2026-12-02 16:07:45] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\parser\Parser.java
+[2026-12-02 16:07:46] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\error\Mark.java
+[2026-12-02 16:07:46] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\events\CommentEvent.java
+[2026-12-02 16:07:46] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\DumperOptions.java
+[2026-12-02 16:07:46] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\composer\Composer.java
+[2026-12-02 16:07:47] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\resolver\Resolver.java
+[2026-12-02 16:07:47] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\nodes\Node.java
+[2026-12-02 16:07:47] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\LoaderOptions.java
+[2026-12-02 16:07:48] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\util\MergeUtils.java
+[2026-12-02 16:07:48] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\nodes\NodeTuple.java
+[2026-12-02 16:07:48] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\nodes\MappingNode.java
+[2026-12-02 16:07:48] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\nodes\CollectionNode.java
+[2026-12-02 16:07:48] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\nodes\Tag.java
+[2026-12-02 16:07:48] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\nodes\NodeId.java
+[2026-12-02 16:07:48] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\util\Tuple.java
+[2026-12-02 16:07:48] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\inspector\TagInspector.java
+[2026-12-02 16:07:48] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\resolver\ResolverTuple.java
+[2026-12-02 16:07:48] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\serializer\AnchorGenerator.java
+[2026-12-02 16:07:48] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\composer\ComposerException.java
+[2026-12-02 16:07:48] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\error\MarkedYAMLException.java
+[2026-12-02 16:07:48] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\error\YAMLException.java
+[2026-12-02 16:07:48] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\constructor\AbstractConstruct.java
+[2026-12-02 16:07:49] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\constructor\Construct.java
+[2026-12-02 16:07:49] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\constructor\BaseConstructor.java
+[2026-12-02 16:07:50] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\introspector\PropertyUtils.java
+[2026-12-02 16:07:55] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\TypeDescription.java
+[2026-12-02 16:07:55] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\nodes\ScalarNode.java
+[2026-12-02 16:07:56] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\nodes\SequenceNode.java
+[2026-12-02 16:07:56] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\introspector\Property.java
+[2026-12-02 16:07:56] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\introspector\PropertySubstitute.java
+[2026-12-02 16:07:56] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\introspector\BeanAccess.java
+[2026-12-02 16:07:56] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\util\PlatformFeatureDetector.java
+[2026-12-02 16:07:56] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\constructor\Constructor.java
+[2026-12-02 16:07:57] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\constructor\SafeConstructor.java
+[2026-12-02 16:07:57] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\constructor\ConstructorException.java
+[2026-12-02 16:07:57] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\constructor\CustomClassLoaderConstructor.java
+[2026-12-02 16:07:57] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\constructor\DuplicateKeyException.java
+[2026-12-02 16:07:57] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\emitter\Emitable.java
+[2026-12-02 16:07:57] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\emitter\Emitter.java
+[2026-12-02 16:07:58] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\util\ArrayStack.java
+[2026-12-02 16:07:58] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\emitter\EmitterState.java
+[2026-12-02 16:07:58] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\emitter\ScalarAnalysis.java
+[2026-12-02 16:07:58] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\emitter\EmitterException.java
+[2026-12-02 16:07:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\env\EnvScalarConstructor.java
+[2026-12-02 16:07:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\error\MissingEnvironmentVariableException.java
+[2026-12-02 16:07:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\events\AliasEvent.java
+[2026-12-02 16:07:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\events\NodeEvent.java
+[2026-12-02 16:07:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\events\CollectionEndEvent.java
+[2026-12-02 16:07:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\events\CollectionStartEvent.java
+[2026-12-02 16:07:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\events\DocumentEndEvent.java
+[2026-12-02 16:07:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\events\DocumentStartEvent.java
+[2026-12-02 16:07:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\events\ImplicitTuple.java
+[2026-12-02 16:07:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\events\MappingEndEvent.java
+[2026-12-02 16:07:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\events\MappingStartEvent.java
+[2026-12-02 16:07:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\events\ScalarEvent.java
+[2026-12-02 16:07:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\events\SequenceEndEvent.java
+[2026-12-02 16:07:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\events\SequenceStartEvent.java
+[2026-12-02 16:07:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\events\StreamEndEvent.java
+[2026-12-02 16:07:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\events\StreamStartEvent.java
+[2026-12-02 16:07:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\external\com\google\gdata\util\common\base\Escaper.java
+[2026-12-02 16:07:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\external\com\google\gdata\util\common\base\PercentEscaper.java
+[2026-12-02 16:07:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\external\com\google\gdata\util\common\base\UnicodeEscaper.java
+[2026-12-02 16:08:00] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\inspector\UnTrustedTagInspector.java
+[2026-12-02 16:08:00] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\introspector\FieldProperty.java
+[2026-12-02 16:08:00] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\introspector\GenericProperty.java
+[2026-12-02 16:08:00] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\introspector\MethodProperty.java
+[2026-12-02 16:08:00] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\introspector\MissingProperty.java
+[2026-12-02 16:08:00] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\nodes\AnchorNode.java
+[2026-12-02 16:08:00] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\parser\ParserException.java
+[2026-12-02 16:08:00] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\parser\ParserImpl.java
+[2026-12-02 16:08:01] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\scanner\Scanner.java
+[2026-12-02 16:08:01] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\parser\Production.java
+[2026-12-02 16:08:01] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\parser\VersionTagsTuple.java
+[2026-12-02 16:08:01] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\reader\StreamReader.java
+[2026-12-02 16:08:01] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\tokens\CommentToken.java
+[2026-12-02 16:08:02] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\tokens\Token.java
+[2026-12-02 16:08:02] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\tokens\BlockEntryToken.java
+[2026-12-02 16:08:02] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\reader\ReaderException.java
+[2026-12-02 16:08:02] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\reader\UnicodeReader.java
+[2026-12-02 16:08:02] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\representer\BaseRepresenter.java
+[2026-12-02 16:08:02] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\representer\Represent.java
+[2026-12-02 16:08:02] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\representer\JsonRepresenter.java
+[2026-12-02 16:08:02] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\representer\Representer.java
+[2026-12-02 16:08:03] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\representer\SafeRepresenter.java
+[2026-12-02 16:08:03] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\scanner\Constant.java
+[2026-12-02 16:08:03] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\scanner\ScannerException.java
+[2026-12-02 16:08:03] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\scanner\ScannerImpl.java
+[2026-12-02 16:08:04] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\scanner\SimpleKey.java
+[2026-12-02 16:08:04] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\serializer\NumberAnchorGenerator.java
+[2026-12-02 16:08:04] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\serializer\Serializer.java
+[2026-12-02 16:08:04] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\serializer\SerializerException.java
+[2026-12-02 16:08:04] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\tokens\AliasToken.java
+[2026-12-02 16:08:04] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\tokens\AnchorToken.java
+[2026-12-02 16:08:04] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\tokens\BlockEndToken.java
+[2026-12-02 16:08:04] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\tokens\BlockMappingStartToken.java
+[2026-12-02 16:08:04] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\tokens\BlockSequenceStartToken.java
+[2026-12-02 16:08:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\tokens\DirectiveToken.java
+[2026-12-02 16:08:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\tokens\DocumentEndToken.java
+[2026-12-02 16:08:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\tokens\DocumentStartToken.java
+[2026-12-02 16:08:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\tokens\FlowEntryToken.java
+[2026-12-02 16:08:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\tokens\FlowMappingEndToken.java
+[2026-12-02 16:08:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\tokens\FlowMappingStartToken.java
+[2026-12-02 16:08:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\tokens\FlowSequenceEndToken.java
+[2026-12-02 16:08:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\tokens\FlowSequenceStartToken.java
+[2026-12-02 16:08:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\tokens\KeyToken.java
+[2026-12-02 16:08:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\tokens\ScalarToken.java
+[2026-12-02 16:08:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\tokens\StreamEndToken.java
+[2026-12-02 16:08:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\tokens\StreamStartToken.java
+[2026-12-02 16:08:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\tokens\TagToken.java
+[2026-12-02 16:08:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\tokens\TagTuple.java
+[2026-12-02 16:08:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\tokens\ValueToken.java
+[2026-12-02 16:08:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\util\ArrayUtils.java
+[2026-12-02 16:08:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\util\EnumUtils.java
+[2026-12-02 16:08:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\util\UriEncoder.java
+[2026-12-02 16:08:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\main\java\org\yaml\snakeyaml\Yaml.java
+[2026-12-02 16:08:06] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java11\org\yaml\snakeyaml\issues\issue1065\CodeLimitTest.java
+[2026-12-02 16:08:06] [javac-extractor-13568] Processing JAR file: E:/SnakeYAML/database/working/jars/junit/junit/4.13.2/junit-4.13.2.jar
+[2026-12-02 16:08:06] [javac-extractor-13568] Processing JAR file: E:/SnakeYAML/database/working/jars/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar
+[2026-12-02 16:08:06] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java11\org\yaml\snakeyaml\issues\issue310\DeepThrowableCauseMatcher.java
+[2026-12-02 16:08:06] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java11\org\yaml\snakeyaml\issues\issue310\Java11OptionalTest.java
+[2026-12-02 16:08:06] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:08:06] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:08:06] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: Java11OptionalTest.class.getPackageName()
+[2026-12-02 16:08:06] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:08:06] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:08:06] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:08:06] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:08:07] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue310\OptionalTesting.java
+[2026-12-02 16:08:08] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\biz\source_code\base64Coder\Base64CoderTest.java
+[2026-12-02 16:08:08] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\AnyObjectExampleTest.java
+[2026-12-02 16:08:08] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\CollectionStyleTest.java
+[2026-12-02 16:08:08] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\collections\ListFileldBeanTest.java
+[2026-12-02 16:08:08] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\collections\TypeSafeListNoGerericsTest.java
+[2026-12-02 16:08:08] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\collections\TypeSafeListTest.java
+[2026-12-02 16:08:08] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\collections\TypeSafeListWithInterfaceTest.java
+[2026-12-02 16:08:09] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\collections\TypeSafeMap2Test.java
+[2026-12-02 16:08:09] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\collections\TypeSafeMapImplementationsTest.java
+[2026-12-02 16:08:09] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\collections\TypeSafeMapTest.java
+[2026-12-02 16:08:09] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\collections\TypeSafePriorityTest.java
+[2026-12-02 16:08:09] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\collections\TypeSafeSetImplementationsTest.java
+[2026-12-02 16:08:10] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\CustomBeanResolverTest.java
+[2026-12-02 16:08:10] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\CustomConstructor.java
+[2026-12-02 16:08:10] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\CustomImplicitResolverTest.java
+[2026-12-02 16:08:10] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\CustomJavaObjectWithBinaryStringTest.java
+[2026-12-02 16:08:10] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\CustomListExampleTest.java
+[2026-12-02 16:08:10] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\CustomMapExampleTest.java
+[2026-12-02 16:08:10] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\CustomNullConstructorTest.java
+[2026-12-02 16:08:10] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\Dice.java
+[2026-12-02 16:08:11] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\DiceExampleTest.java
+[2026-12-02 16:08:11] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\DumpExampleTest.java
+[2026-12-02 16:08:11] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\enumset\Day.java
+[2026-12-02 16:08:11] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\enumset\YamlEnumSetTest.java
+[2026-12-02 16:08:11] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\Hero.java
+[2026-12-02 16:08:11] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\IgnoreTagsExampleTest.java
+[2026-12-02 16:08:11] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\jodatime\JodaTimeExampleTest.java
+[2026-12-02 16:08:11] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/org/joda/joda-convert/2.2.3/joda-convert-2.2.3.jar
+[2026-12-02 16:08:11] [javac-extractor-13568] Fetch https://repo.maven.apache.org/maven2/org/xbib/elasticsearch/joda/6.3.2.1/joda-6.3.2.1.jar
+[2026-12-02 16:08:12] [javac-extractor-13568]   Adding container RemoteArchiveContainer[https://repo.maven.apache.org/maven2, org.joda:joda-convert:jar:2.2.3] to the classpath
+[2026-12-02 16:08:13] [javac-extractor-13568] Processing JAR file: E:/SnakeYAML/database/working/jars/joda-time/joda-time/2.11.1/joda-time-2.11.1.jar
+[2026-12-02 16:08:13] [javac-extractor-13568] Processing JAR file: E:/SnakeYAML/database/working/jars/org/joda/joda-convert/2.2.3/joda-convert-2.2.3.jar
+[2026-12-02 16:08:13] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\jodatime\JodaTimeFlowStylesTest.java
+[2026-12-02 16:08:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\jodatime\JodaTimeImplicitContructor.java
+[2026-12-02 16:08:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\jodatime\JodaTimeRepresenter.java
+[2026-12-02 16:08:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\jodatime\MyBean.java
+[2026-12-02 16:08:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\KeyIsNotTheSameAsFieldTest.java
+[2026-12-02 16:08:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\LoadExampleTest.java
+[2026-12-02 16:08:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\resolver\CustomResolver.java
+[2026-12-02 16:08:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\resolver\CustomResolverTest.java
+[2026-12-02 16:08:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\resolver\JsonBooleanResolver.java
+[2026-12-02 16:08:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\resolver\NoTimeIntResolver.java
+[2026-12-02 16:08:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\SafeConstructorExampleTest.java
+[2026-12-02 16:08:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\SelectiveConstructorTest.java
+[2026-12-02 16:08:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\SelectiveConstructorTest.java
+[2026-12-02 16:08:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\spring\DataRegistry.java
+[2026-12-02 16:08:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\spring\TestEntity.java
+[2026-12-02 16:08:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\spring\TestEntityDescription.java
+[2026-12-02 16:08:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\staticstate\JavaBeanWithStaticState.java
+[2026-12-02 16:08:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\staticstate\StaticFieldsTest.java
+[2026-12-02 16:08:15] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\staticstate\StaticFieldsWrapperTest.java
+[2026-12-02 16:08:15] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\examples\staticstate\Wrapper.java
+[2026-12-02 16:08:15] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\pyyaml\AnInstance.java
+[2026-12-02 16:08:15] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\pyyaml\CanonicalException.java
+[2026-12-02 16:08:15] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\pyyaml\CanonicalLoader.java
+[2026-12-02 16:08:15] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\pyyaml\CanonicalParser.java
+[2026-12-02 16:08:15] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\pyyaml\CanonicalScanner.java
+[2026-12-02 16:08:15] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\pyyaml\PyCanonicalTest.java
+[2026-12-02 16:08:15] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\pyyaml\PyImportTest.java
+[2026-12-02 16:08:16] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\pyyaml\PyEmitterTest.java
+[2026-12-02 16:08:16] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\pyyaml\PyErrorsTest.java
+[2026-12-02 16:08:16] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\pyyaml\PyMarkTest.java
+[2026-12-02 16:08:16] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\pyyaml\PyReaderTest.java
+[2026-12-02 16:08:16] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\pyyaml\PyRecursiveTest.java
+[2026-12-02 16:08:16] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\pyyaml\PyStructureTest.java
+[2026-12-02 16:08:16] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\pyyaml\PyTokensTest.java
+[2026-12-02 16:08:16] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\Address.java
+[2026-12-02 16:08:17] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\array\BooleanArr.java
+[2026-12-02 16:08:17] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\array\ByteArr.java
+[2026-12-02 16:08:17] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\array\CharArr.java
+[2026-12-02 16:08:17] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\array\DoubleArr.java
+[2026-12-02 16:08:17] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\array\FloatArr.java
+[2026-12-02 16:08:17] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\array\IntArr.java
+[2026-12-02 16:08:17] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\array\LongArr.java
+[2026-12-02 16:08:17] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\array\PrimitiveArrayTest.java
+[2026-12-02 16:08:17] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\array\ShortArr.java
+[2026-12-02 16:08:17] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\BinaryBean.java
+[2026-12-02 16:08:17] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\BinaryJavaBeanTest.java
+[2026-12-02 16:08:17] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\Chapter2_1Test.java
+[2026-12-02 16:08:18] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\Chapter2_2Test.java
+[2026-12-02 16:08:18] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\Chapter2_3Test.java
+[2026-12-02 16:08:18] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\Chapter2_4Test.java
+[2026-12-02 16:08:18] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\Chapter2_5Test.java
+[2026-12-02 16:08:18] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\CollectionWithBeanYamlTest.java
+[2026-12-02 16:08:18] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\comment\ComposerWithCommentEnabledTest.java
+[2026-12-02 16:08:19] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\comment\EmitterWithCommentEnabledTest.java
+[2026-12-02 16:08:19] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\comment\MapWithCommentsFailureTest.java
+[2026-12-02 16:08:19] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\comment\ParserWithCommentEnabledTest.java
+[2026-12-02 16:08:19] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\comment\ProblematicYamlTest.java
+[2026-12-02 16:08:19] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\comment\ScannerWithCommentEnabledTest.java
+[2026-12-02 16:08:19] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\comment\SerializerWithCommentEnabledTest.java
+[2026-12-02 16:08:19] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\composer\ComposerImplTest.java
+[2026-12-02 16:08:19] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\AbstractConstructTest.java
+[2026-12-02 16:08:20] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\ArrayTagsTest.java
+[2026-12-02 16:08:20] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\Wheel.java
+[2026-12-02 16:08:20] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\AtomicJavaBean.java
+[2026-12-02 16:08:20] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\BeanConstructorTest.java
+[2026-12-02 16:08:20] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\BigDecimalBeanConstructorTest.java
+[2026-12-02 16:08:20] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\BigDecimalJavaBean.java
+[2026-12-02 16:08:20] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\Car.java
+[2026-12-02 16:08:20] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\Child1.java
+[2026-12-02 16:08:20] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\ClassTagsTest.java
+[2026-12-02 16:08:20] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\ConstructorMappingTest.java
+[2026-12-02 16:08:20] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\ConstructorSequenceTest.java
+[2026-12-02 16:08:21] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\ConstructorTest.java
+[2026-12-02 16:08:21] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\CustomClassLoaderConstructorTest.java
+[2026-12-02 16:08:21] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\FilterClassesConstructorTest.java
+[2026-12-02 16:08:21] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\ImplicitTagsTest.java
+[2026-12-02 16:08:21] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\IncompleteBeanConstructorTest.java
+[2026-12-02 16:08:21] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\IncompleteJavaBean.java
+[2026-12-02 16:08:21] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\MockDateBeanConstructorTest.java
+[2026-12-02 16:08:21] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\MyCar.java
+[2026-12-02 16:08:22] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\MyWheel.java
+[2026-12-02 16:08:22] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\Parent1.java
+[2026-12-02 16:08:22] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\Person.java
+[2026-12-02 16:08:22] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\PrefixConstructorTest.java
+[2026-12-02 16:08:22] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\SafeConstructorTest.java
+[2026-12-02 16:08:22] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\TestBean.java
+[2026-12-02 16:08:22] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\TestBean1.java
+[2026-12-02 16:08:22] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\TypeSafeCollectionsTest.java
+[2026-12-02 16:08:22] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\constructor\VectorTest.java
+[2026-12-02 16:08:22] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\DumperOptionsTest.java
+[2026-12-02 16:08:22] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\emitter\EmitCommentAndSpacesTest.java
+[2026-12-02 16:08:23] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\emitter\EmitterMultiLineTest.java
+[2026-12-02 16:08:23] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\emitter\EmitterTest.java
+[2026-12-02 16:08:24] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\emitter\EmptyStringOutputTest.java
+[2026-12-02 16:08:24] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\emitter\EventConstructor.java
+[2026-12-02 16:08:24] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\emitter\template\MyBean.java
+[2026-12-02 16:08:25] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\immutable\Point.java
+[2026-12-02 16:08:25] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\emitter\template\VelocityTest.java
+[2026-12-02 16:08:26] [javac-extractor-13568] Processing JAR file: E:/SnakeYAML/database/working/jars/org/apache/velocity/velocity-engine-core/2.3/velocity-engine-core-2.3.jar
+[2026-12-02 16:08:26] [javac-extractor-13568] Processing JAR file: E:/SnakeYAML/database/working/jars/org/slf4j/slf4j-api/1.7.30/slf4j-api-1.7.30.jar
+[2026-12-02 16:08:26] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\EnumBean.java
+[2026-12-02 16:08:27] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\Suit.java
+[2026-12-02 16:08:27] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\EnumBeanGen.java
+[2026-12-02 16:08:27] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\EnumBeanGenTest.java
+[2026-12-02 16:08:27] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\EnumTest.java
+[2026-12-02 16:08:27] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\env\ApplicationProperties.java
+[2026-12-02 16:08:27] [javac-extractor-13568] Processing JAR file: E:/SnakeYAML/database/working/jars/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar
+[2026-12-02 16:08:27] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\env\EnvFormatTest.java
+[2026-12-02 16:08:27] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\env\EnvLombokTest.java
+[2026-12-02 16:08:28] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\env\EnvScalarConstructorTest.java
+[2026-12-02 16:08:28] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\env\EnvTagTest.java
+[2026-12-02 16:08:28] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\env\EnvVariableTest.java
+[2026-12-02 16:08:28] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\error\MarkedYAMLExceptionTest.java
+[2026-12-02 16:08:28] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\error\MarkTest.java
+[2026-12-02 16:08:28] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\error\WrappedExceptionsTest.java
+[2026-12-02 16:08:28] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\events\ScalarEventTest.java
+[2026-12-02 16:08:28] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\Example2_24Test.java
+[2026-12-02 16:08:28] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\Example2_27Test.java
+[2026-12-02 16:08:28] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\ExclamationTagTest.java
+[2026-12-02 16:08:28] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\generics\AbstractAnimal.java
+[2026-12-02 16:08:29] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\generics\Bird.java
+[2026-12-02 16:08:29] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\generics\Nest.java
+[2026-12-02 16:08:29] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\generics\BirdTest.java
+[2026-12-02 16:08:29] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\generics\GenericArrayTypeTest.java
+[2026-12-02 16:08:29] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\generics\ObjectValues.java
+[2026-12-02 16:08:29] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\generics\ObjectValuesTest.java
+[2026-12-02 16:08:29] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\generics\ObjectValuesWithParam.java
+[2026-12-02 16:08:29] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\immutable\Animal.java
+[2026-12-02 16:08:29] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\immutable\Code.java
+[2026-12-02 16:08:29] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\immutable\Code2.java
+[2026-12-02 16:08:29] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\immutable\Code3.java
+[2026-12-02 16:08:29] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\immutable\Code4.java
+[2026-12-02 16:08:29] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\immutable\Color.java
+[2026-12-02 16:08:29] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\immutable\Dog.java
+[2026-12-02 16:08:29] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\immutable\DogImmutableTest.java
+[2026-12-02 16:08:29] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\immutable\HouseBean.java
+[2026-12-02 16:08:29] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\immutable\ImmutablesRepresenter.java
+[2026-12-02 16:08:30] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\immutable\MoreImmutablesTest.java
+[2026-12-02 16:08:30] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\immutable\Point2.java
+[2026-12-02 16:08:30] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\immutable\Point3d.java
+[2026-12-02 16:08:30] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\immutable\primitives\BunchOfPrimitives.java
+[2026-12-02 16:08:30] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\immutable\primitives\ImmutablePrimitivesRepresenter.java
+[2026-12-02 16:08:30] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\immutable\primitives\ImmutablePrimitivesTest.java
+[2026-12-02 16:08:30] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\immutable\Shape.java
+[2026-12-02 16:08:30] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\immutable\ShapeImmutableTest.java
+[2026-12-02 16:08:30] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\immutable\SuperColor.java
+[2026-12-02 16:08:30] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\InputOutputExceptionTest.java
+[2026-12-02 16:08:31] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\inspector\TrustedPrefixesTagInspector.java
+[2026-12-02 16:08:31] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\inspector\TrustedTagInspector.java
+[2026-12-02 16:08:31] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\introspector\PropertyTest.java
+[2026-12-02 16:08:31] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\introspector\TestAnnotation.java
+[2026-12-02 16:08:31] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\introspector\TestBean.java
+[2026-12-02 16:08:31] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\Invoice.java
+[2026-12-02 16:08:31] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\Person.java
+[2026-12-02 16:08:31] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\Product.java
+[2026-12-02 16:08:31] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue100\Data.java
+[2026-12-02 16:08:31] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue100\DataBean.java
+[2026-12-02 16:08:31] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue100\DataMore.java
+[2026-12-02 16:08:31] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue100\MergeJavaBeanTest.java
+[2026-12-02 16:08:31] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue100\MergeMapsTest.java
+[2026-12-02 16:08:31] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue102\BigDataLoadTest.java
+[2026-12-02 16:08:32] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue102\DataBean.java
+[2026-12-02 16:08:32] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue103\FakeMap.java
+[2026-12-02 16:08:32] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue103\MergingTest.java
+[2026-12-02 16:08:32] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue1061\FuzzYAMLRead56902Test.java
+[2026-12-02 16:08:32] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue1064\FuzzyCollectionTest.java
+[2026-12-02 16:08:32] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue1065\DocumentSizeLimitTest.java
+[2026-12-02 16:08:32] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue1076\NewLineTest.java
+[2026-12-02 16:08:32] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue1079\FinalizeConstructionTest.java
+[2026-12-02 16:08:32] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue1080\FixedYamlResolver.java
+[2026-12-02 16:08:32] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue1080\PatternDefinitionTest.java
+[2026-12-02 16:08:32] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue1086\DereferenceAliasesTest.java
+[2026-12-02 16:08:32] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue1088\YamlSingleLetterTest.java
+[2026-12-02 16:08:33] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue1089\AnchorsTest.java
+[2026-12-02 16:08:33] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue1091\FileEncodingTest.java
+[2026-12-02 16:08:33] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue1096\MergeOnComposeTest.java
+[2026-12-02 16:08:33] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue1096\MergeOnSerializeTest.java
+[2026-12-02 16:08:33] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue1098\OpenApiTest.java
+[2026-12-02 16:08:33] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue10\BasicDumpTest.java
+[2026-12-02 16:08:33] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue10\DataSource.java
+[2026-12-02 16:08:33] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue10\DataSources.java
+[2026-12-02 16:08:33] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue10\JDBCDataSource.java
+[2026-12-02 16:08:33] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue1100\JacksonTest.java
+[2026-12-02 16:08:43] [javac-extractor-13568] Processing JAR file: E:/SnakeYAML/database/working/jars/com/fasterxml/jackson/core/jackson-core/2.18.1/jackson-core-2.18.1.jar
+[2026-12-02 16:08:43] [javac-extractor-13568] Processing JAR file: E:/SnakeYAML/database/working/jars/com/fasterxml/jackson/core/jackson-databind/2.18.1/jackson-databind-2.18.1.jar
+[2026-12-02 16:08:43] [javac-extractor-13568] Processing JAR file: E:/SnakeYAML/database/working/jars/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.18.1/jackson-dataformat-yaml-2.18.1.jar
+[2026-12-02 16:08:43] [javac-extractor-13568] Processing JAR file: E:/SnakeYAML/database/working/jars/com/fasterxml/jackson/core/jackson-annotations/2.18.1/jackson-annotations-2.18.1.jar
+[2026-12-02 16:08:43] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue1100\YamlRoot.java
+[2026-12-02 16:08:43] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue1101\OptionToLogDuplicateKeysTest.java
+[2026-12-02 16:08:43] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\util\LogCollector.java
+[2026-12-02 16:08:43] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue1106\LogMessagesAtCorrectLevelTest.java
+[2026-12-02 16:08:44] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue1108\DumpCommentInFlowStyleTest.java
+[2026-12-02 16:08:44] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue1110\ParseJsonTest.java
+[2026-12-02 16:08:44] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue1116\SequenceCommentDashTest.java
+[2026-12-02 16:08:44] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue1117\IndirectRecursiveKeyTest.java
+[2026-12-02 16:08:44] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue111\LongUriTest.java
+[2026-12-02 16:08:44] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue112\MyClass.java
+[2026-12-02 16:08:44] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue112\MyCompositeObject.java
+[2026-12-02 16:08:45] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue112\ParameterisedTypeLoadingTestCase.java
+[2026-12-02 16:08:45] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue114\PreserveTypeTest.java
+[2026-12-02 16:08:45] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue115\IssueBean.java
+[2026-12-02 16:08:45] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue115\ParameterizedBean.java
+[2026-12-02 16:08:45] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue115\ParameterizedJavaBeanTest.java
+[2026-12-02 16:08:45] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue115\ParameterizedTest.java
+[2026-12-02 16:08:45] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue115\ParameterizedTest.java
+[2026-12-02 16:08:45] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue115\ParameterizedTest.java
+[2026-12-02 16:08:45] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue116\HiddenSpecial.java
+[2026-12-02 16:08:45] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue116\NoFieldsTest.java
+[2026-12-02 16:08:45] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue116\NoFieldsTest.java
+[2026-12-02 16:08:45] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue116\NoFieldsTest.java
+[2026-12-02 16:08:45] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue11\YamlMapTest.java
+[2026-12-02 16:08:46] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue124\Bean124.java
+[2026-12-02 16:08:46] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue124\DumpTest.java
+[2026-12-02 16:08:46] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue127\Bean.java
+[2026-12-02 16:08:46] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue127\NullAliasTest.java
+[2026-12-02 16:08:46] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue132\ScalarEventTagTest.java
+[2026-12-02 16:08:46] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue133\StackOverflowTest.java
+[2026-12-02 16:08:46] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue136\TabInScalarTest.java
+[2026-12-02 16:08:46] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue137\SupplementaryCharactersTest.java
+[2026-12-02 16:08:46] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue138\ReaderExceptionTest.java
+[2026-12-02 16:08:46] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue139\MergeValueTest.java
+[2026-12-02 16:08:47] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue139\UniqueKeyTest.java
+[2026-12-02 16:08:47] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue141\ConfigurableTimezoneTest.java
+[2026-12-02 16:08:47] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue142\DerivedMapTest.java
+[2026-12-02 16:08:47] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue143\GenericMapTest.java
+[2026-12-02 16:08:47] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue144\BeanData.java
+[2026-12-02 16:08:47] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue144\FloatPropertyTest.java
+[2026-12-02 16:08:47] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue145\AbstractThing.java
+[2026-12-02 16:08:47] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue145\CompleteThing.java
+[2026-12-02 16:08:47] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue145\LineNumberInExceptionTest.java
+[2026-12-02 16:08:47] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue147\PrintableTest.java
+[2026-12-02 16:08:48] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue148\PrintableUnicodeTest.java
+[2026-12-02 16:08:48] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue149\ComponentBean.java
+[2026-12-02 16:08:48] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue149\GlobalDirectivesTest.java
+[2026-12-02 16:08:48] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue150\Car.java
+[2026-12-02 16:08:48] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue150\Wheel.java
+[2026-12-02 16:08:48] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue150\YamlLoadAsIssueTest.java
+[2026-12-02 16:08:48] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue151\EscapedUnicodeTest.java
+[2026-12-02 16:08:48] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue154\MissingPropertyTest.java
+[2026-12-02 16:08:48] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue154\TestBean.java
+[2026-12-02 16:08:48] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue155\BinaryTest.java
+[2026-12-02 16:08:48] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue163\LinearScalaTralingTest.java
+[2026-12-02 16:08:48] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue171\ClassWithGenericMap.java
+[2026-12-02 16:08:49] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue171\CustomRepresenter.java
+[2026-12-02 16:08:49] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue171\GenericExtendsObjectTest.java
+[2026-12-02 16:08:49] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue173\RecursiveAnchorTest.java
+[2026-12-02 16:08:49] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue176\SingleQuoteTest.java
+[2026-12-02 16:08:49] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue177\PointBean.java
+[2026-12-02 16:08:49] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue177\PointBeanTest.java
+[2026-12-02 16:08:49] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue177\Points.java
+[2026-12-02 16:08:49] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue182\InfinityFloatBean.java
+[2026-12-02 16:08:50] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue182\InfinityFloatBeanTest.java
+[2026-12-02 16:08:50] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue183\NumberBean.java
+[2026-12-02 16:08:50] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue183\NumberBeanTest.java
+[2026-12-02 16:08:50] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue188\ErrorMessageTest.java
+[2026-12-02 16:08:50] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue192\EqualsSignTest.java
+[2026-12-02 16:08:50] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue193\AbstractBeanTest.java
+[2026-12-02 16:08:50] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue193\BeanA.java
+[2026-12-02 16:08:50] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue193\BeanA1.java
+[2026-12-02 16:08:50] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue193\TestYaml.java
+[2026-12-02 16:08:50] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue203\ContentIdentifier.java
+[2026-12-02 16:08:50] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue203\Identifiable.java
+[2026-12-02 16:08:50] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue203\ContentIdentifierImpl.java
+[2026-12-02 16:08:50] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue203\DataBean.java
+[2026-12-02 16:08:50] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue203\GenericTest.java
+[2026-12-02 16:08:50] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue205\AppleSmileTest.java
+[2026-12-02 16:08:50] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue207\OctalNumberTest.java
+[2026-12-02 16:08:50] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue24\LineNumberTest.java
+[2026-12-02 16:08:50] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue29\BigJavaBean.java
+[2026-12-02 16:08:51] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue29\FlexibleScalarStylesInJavaBeanTest.java
+[2026-12-02 16:08:51] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue29\FlexibleScalarStyleTest.java
+[2026-12-02 16:08:51] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue306\BeanWithId.java
+[2026-12-02 16:08:51] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue306\UuidSupportTest.java
+[2026-12-02 16:08:51] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue307\Blocks.java
+[2026-12-02 16:08:51] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue307\CustomerBean.java
+[2026-12-02 16:08:51] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue307\OrderBean.java
+[2026-12-02 16:08:51] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue307\OrderAnnotation.java
+[2026-12-02 16:08:51] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue307\OrderTest.java
+[2026-12-02 16:08:52] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue310\Java8OptionalTest.java
+[2026-12-02 16:08:52] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue310\Option.java
+[2026-12-02 16:08:52] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue310\Person.java
+[2026-12-02 16:08:52] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue310\PropertyWithPrivateConstructorTest.java
+[2026-12-02 16:08:52] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue311\BeanWithEnum.java
+[2026-12-02 16:08:52] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue311\BooleanEnum.java
+[2026-12-02 16:08:52] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue311\BooleanEnumTest.java
+[2026-12-02 16:08:52] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue318\ContextClassLoaderTest.java
+[2026-12-02 16:08:52] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue322_382\PropertyWithoutGetterTest.java
+[2026-12-02 16:08:52] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue322_382\PublicFooWithPublicFields.java
+[2026-12-02 16:08:53] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue332\Data.java
+[2026-12-02 16:08:53] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue332\DataTest.java
+[2026-12-02 16:08:53] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue335\JavaLangObjectTest.java
+[2026-12-02 16:08:53] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue337\DuplicateKeyTest.java
+[2026-12-02 16:08:53] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue341\MultiBean.java
+[2026-12-02 16:08:53] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue341\MultiRepresenter.java
+[2026-12-02 16:08:53] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue341\MultiRepresenterTest.java
+[2026-12-02 16:08:53] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue348\model\Bar.java
+[2026-12-02 16:08:53] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue348\model\Foo.java
+[2026-12-02 16:08:53] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue348\model\Baz.java
+[2026-12-02 16:08:53] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue348\MultiLevelImmutableTest.java
+[2026-12-02 16:08:53] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue349\YamlBase64BinaryTest.java
+[2026-12-02 16:08:53] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue351\MergedOrderTest.java
+[2026-12-02 16:08:54] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue354\PunctuationInTheBeginningTest.java
+[2026-12-02 16:08:54] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue358\UnexpectedIndentTest.java
+[2026-12-02 16:08:54] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue373\ModelMapIntegerBigdecimal.java
+[2026-12-02 16:08:54] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue373\UnknownRepresenterTest.java
+[2026-12-02 16:08:54] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue374\NumberAsJavaBeanPropertyTest.java
+[2026-12-02 16:08:54] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue375\EmptyDocumentTest.java
+[2026-12-02 16:08:54] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue377\BillionLaughsAttackTest.java
+[2026-12-02 16:08:54] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue377\ReferencesTest.java
+[2026-12-02 16:08:54] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue377\ReferencesWithListsTest.java
+[2026-12-02 16:08:54] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue377\SpaceAfterAliasTest.java
+[2026-12-02 16:08:54] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue383\RepresenterConfigurationTest.java
+[2026-12-02 16:08:55] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue386\DuplicateKeysOrderTest.java
+[2026-12-02 16:08:55] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue387\YamlExecuteProcessContextTest.java
+[2026-12-02 16:08:55] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue38\Bean.java
+[2026-12-02 16:08:55] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue38\BigNumberIdTest.java
+[2026-12-02 16:08:55] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue395\ReportPositionForDuplicateKeyTest.java
+[2026-12-02 16:08:55] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue397\ColonInFlowContextInListTest.java
+[2026-12-02 16:08:55] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue397\ColonInFlowContextInMapTest.java
+[2026-12-02 16:08:55] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue397\ColonInFlowContextInSetTest.java
+[2026-12-02 16:08:56] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue409\DumpEnumAsJavabeanPropertyTest.java
+[2026-12-02 16:08:56] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue40\DogFoodBean.java
+[2026-12-02 16:08:56] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue40\DogFoodBeanTest.java
+[2026-12-02 16:08:56] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue416\IndentWithIndicatorTest.java
+[2026-12-02 16:08:56] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue423\DaylightSavingsTest.java
+[2026-12-02 16:08:56] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue426\NullDuplicateKeyTest.java
+[2026-12-02 16:08:56] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue431\FlexSimleKeyTest.java
+[2026-12-02 16:08:56] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue437\BinaryRoundTripTest.java
+[2026-12-02 16:08:56] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue440\LiteralWithTrailingSpacesTest.java
+[2026-12-02 16:08:56] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue449\LeadingZeroStringTest.java
+[2026-12-02 16:08:57] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue467\MergeTest.java
+[2026-12-02 16:08:57] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue468\NonAsciiAnchorTest.java
+[2026-12-02 16:08:57] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue46\FileTest.java
+[2026-12-02 16:08:57] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue474\ByteParseTest.java
+[2026-12-02 16:08:57] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue478\Location.java
+[2026-12-02 16:08:57] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue478\PropertyOrderTest.java
+[2026-12-02 16:08:57] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue479\CredentialAppConfig.java
+[2026-12-02 16:08:57] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue479\Mysql.java
+[2026-12-02 16:08:57] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue479\DemoProperty.java
+[2026-12-02 16:08:57] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue479\MergeKeyDeepMergeTest.java
+[2026-12-02 16:08:57] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue47\IncompleteBean.java
+[2026-12-02 16:08:57] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue47\ReadOnlyPropertiesTest.java
+[2026-12-02 16:08:57] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue480\AnchorUnicodeTest.java
+[2026-12-02 16:08:57] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue481\DumpAnchorTest.java
+[2026-12-02 16:08:57] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue484\Base60FloatTest.java
+[2026-12-02 16:08:58] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue485\RestrictAliasNamesTest.java
+[2026-12-02 16:08:58] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue48\Bean.java
+[2026-12-02 16:08:58] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue48\SkipJavaBeanPropertyTest.java
+[2026-12-02 16:08:58] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue49\CalendarBean.java
+[2026-12-02 16:08:58] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue49\CalendarTest.java
+[2026-12-02 16:08:58] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue500\FailIteratorOnlyWhenErrorFoundTest.java
+[2026-12-02 16:08:58] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue506\ParseStringsThatAlmostLookLikeInts.java
+[2026-12-02 16:08:58] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue50\SnakeyamlTest.java
+[2026-12-02 16:08:58] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue512\ListWithCommentTest.java
+[2026-12-02 16:08:58] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue517\TrailingTabTest.java
+[2026-12-02 16:08:58] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue51\UnicodeStyleTest.java
+[2026-12-02 16:08:58] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue520\ChompingTest.java
+[2026-12-02 16:08:58] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue522\JavaBeanWithPropertiesLikeBooleanValuesTest.java
+[2026-12-02 16:08:58] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue525\FuzzyStackOverflowTest.java
+[2026-12-02 16:08:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue526\Fuzzy47027Test.java
+[2026-12-02 16:08:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue527\Fuzzy47047Test.java
+[2026-12-02 16:08:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue529\Fuzzy47028Test.java
+[2026-12-02 16:08:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue52\LineBreakDooubleQuotedTest.java
+[2026-12-02 16:08:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue530\Fuzzy47039Test.java
+[2026-12-02 16:08:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue531\Fuzzy47081Test.java
+[2026-12-02 16:08:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue543\Fuzzer50355Test.java
+[2026-12-02 16:08:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue544\DoubleQuoteTest.java
+[2026-12-02 16:08:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue547\ByteLimitTest.java
+[2026-12-02 16:08:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue55\Blog.java
+[2026-12-02 16:08:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue55\Post.java
+[2026-12-02 16:08:59] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue55\FieldListTest.java
+[2026-12-02 16:09:00] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue55\JavaBeanListTest.java
+[2026-12-02 16:09:00] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue55\YamlFieldAccessCollectionTest.java
+[2026-12-02 16:09:00] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue561\GlobalTagRejectionTest.java
+[2026-12-02 16:09:00] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue56\CodeBean.java
+[2026-12-02 16:09:00] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue56\PerlTest.java
+[2026-12-02 16:09:00] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue576\FuzzYAMLRead50431Test.java
+[2026-12-02 16:09:00] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue58\NullValueDumperTest.java
+[2026-12-02 16:09:00] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue60\CustomOrderTest.java
+[2026-12-02 16:09:00] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue60\SkipBean.java
+[2026-12-02 16:09:01] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue60\SkipBeanTest.java
+[2026-12-02 16:09:01] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue61\GenericListBeanTest.java
+[2026-12-02 16:09:01] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue61\GenericMapBeanTest.java
+[2026-12-02 16:09:01] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue64\MethodDesc.java
+[2026-12-02 16:09:01] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue64\ParameterizedTypeTest.java
+[2026-12-02 16:09:01] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue67\NonAsciiCharsInClassNameTest.java
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind ErrorExpr
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Erroneous node in tree: (ERROR)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind ErrorExpr
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Erroneous node in tree: (ERROR)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown method invocation of kind IDENTIFIER: mico()
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: obj.setId(1)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: obj.setName("Foo bar baz")
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind ErrorExpr
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Erroneous node in tree: (ERROR)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: obj.getId()
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: obj.getName()
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind ErrorExpr
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Erroneous node in tree: (ERROR)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind ErrorExpr
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Erroneous node in tree: (ERROR)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown method invocation of kind IDENTIFIER: mico()
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: obj.setId(123)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: obj.setName("Foo bar 123")
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: repr.addClassTag(AcadÃ)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind ErrorExpr
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Erroneous node in tree: (ERROR)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind ErrorExpr
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Erroneous node in tree: (ERROR)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind ErrorExpr
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Erroneous node in tree: (ERROR)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown method invocation of kind IDENTIFIER: mico()
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: obj.setId(123)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: obj.setName("Foo bar 123")
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown method invocation of kind MEMBER_SELECT: repr.addClassTag(AcadÃ)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind ErrorExpr
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Erroneous node in tree: (ERROR)
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-12-02 16:09:01] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue68\NonAsciiCharacterTest.java
+[2026-12-02 16:09:01] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue72\CollectionTest.java
+[2026-12-02 16:09:02] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue73\ArrayListTest.java
+[2026-12-02 16:09:02] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue73\Blog.java
+[2026-12-02 16:09:02] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue73\Post.java
+[2026-12-02 16:09:02] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue73\DumpSetAsSequenceExampleTest.java
+[2026-12-02 16:09:02] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue73\RecursiveSetTest.java
+[2026-12-02 16:09:02] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue73\RecursiveSortedSetTest.java
+[2026-12-02 16:09:02] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue73\SetAsSequenceTest.java
+[2026-12-02 16:09:02] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue73\TreeSetTest.java
+[2026-12-02 16:09:03] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue74\ArrayBeanTest.java
+[2026-12-02 16:09:03] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue82\PropOrderInfluenceWhenAliasedInGenericCollectionTest.java
+[2026-12-02 16:09:03] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue8\Person.java
+[2026-12-02 16:09:03] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue8\PrattleRepresenterTest.java
+[2026-12-02 16:09:03] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue94\ChangeRuntimeClassTest.java
+[2026-12-02 16:09:03] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue94\Entity.java
+[2026-12-02 16:09:03] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue94\EntityLoadingProxy.java
+[2026-12-02 16:09:03] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue95\ArrayInGenericCollectionTest.java
+[2026-12-02 16:09:04] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue97\Blog.java
+[2026-12-02 16:09:04] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue97\Post.java
+[2026-12-02 16:09:04] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue97\YamlSortedSetTest.java
+[2026-12-02 16:09:04] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\issues\issue99\YamlBase64Test.java
+[2026-12-02 16:09:04] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\javabeans\ConstructEmptyBeanTest.java
+[2026-12-02 16:09:04] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\javabeans\Door.java
+[2026-12-02 16:09:04] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\javabeans\FrontDoor.java
+[2026-12-02 16:09:04] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\javabeans\House.java
+[2026-12-02 16:09:04] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\javabeans\Room.java
+[2026-12-02 16:09:04] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\javabeans\HouseTest.java
+[2026-12-02 16:09:04] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\javabeans\LongTest.java
+[2026-12-02 16:09:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\javabeans\Shape.java
+[2026-12-02 16:09:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\javabeans\StringArrayTest.java
+[2026-12-02 16:09:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\javabeans\Triangle.java
+[2026-12-02 16:09:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\javabeans\TriangleBean.java
+[2026-12-02 16:09:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\javabeans\TriangleBeanTest.java
+[2026-12-02 16:09:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\JavaBeanTimeStampTest.java
+[2026-12-02 16:09:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\JavaBeanWithNullValues.java
+[2026-12-02 16:09:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\JavaBeanWithNullValuesTest.java
+[2026-12-02 16:09:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\JavaBeanWithSqlTimestamp.java
+[2026-12-02 16:09:05] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\jmh\EmitterBenchmark.java
+[2026-12-02 16:09:07] [javac-extractor-13568] Processing JAR file: E:/SnakeYAML/database/working/jars/org/openjdk/jmh/jmh-core/1.36/jmh-core-1.36.jar
+[2026-12-02 16:09:07] [javac-extractor-13568] Processing JAR file: E:/SnakeYAML/database/working/jars/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar
+[2026-12-02 16:09:07] [javac-extractor-13568] Processing JAR file: E:/SnakeYAML/database/working/jars/org/apache/commons/commons-math3/3.2/commons-math3-3.2.jar
+[2026-12-02 16:09:07] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\jmh\ParseBenchmark.java
+[2026-12-02 16:09:08] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\json\DumperJsonTest.java
+[2026-12-02 16:09:08] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\json\JsonTest.java
+[2026-12-02 16:09:08] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\lowlevel\LowLevelApiTest.java
+[2026-12-02 16:09:08] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\nodes\MappingNodeTest.java
+[2026-12-02 16:09:08] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\nodes\NodeTest.java
+[2026-12-02 16:09:08] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\nodes\NodeTupleTest.java
+[2026-12-02 16:09:08] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\nodes\ScalarNodeTest.java
+[2026-12-02 16:09:08] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\nodes\SequenceNodeTest.java
+[2026-12-02 16:09:08] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\nodes\TagsTest.java
+[2026-12-02 16:09:09] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\nodes\TagTest.java
+[2026-12-02 16:09:09] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\parser\ParserImplTest.java
+[2026-12-02 16:09:09] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\parser\VersionTagsTupleTest.java
+[2026-12-02 16:09:09] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\partialconstruct\DeveloperBean.java
+[2026-12-02 16:09:09] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\partialconstruct\FragmentComposer.java
+[2026-12-02 16:09:09] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\partialconstruct\FragmentComposerTest.java
+[2026-12-02 16:09:09] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\PropertyUtilsSharingTest.java
+[2026-12-02 16:09:09] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\reader\IoReaderTest.java
+[2026-12-02 16:09:09] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\reader\ReaderBomTest.java
+[2026-12-02 16:09:09] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\reader\ReaderStringTest.java
+[2026-12-02 16:09:09] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\reader\WindowsTest.java
+[2026-12-02 16:09:10] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\recursive\AbstractHuman.java
+[2026-12-02 16:09:10] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\recursive\generics\AbstractHumanGen.java
+[2026-12-02 16:09:10] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\recursive\generics\HumanGen.java
+[2026-12-02 16:09:10] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\recursive\generics\HumanGen2.java
+[2026-12-02 16:09:10] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\recursive\generics\HumanGen3.java
+[2026-12-02 16:09:10] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\recursive\generics\HumanGenericsTest.java
+[2026-12-02 16:09:10] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\recursive\Human.java
+[2026-12-02 16:09:11] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\recursive\Human2.java
+[2026-12-02 16:09:11] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\recursive\Human3.java
+[2026-12-02 16:09:11] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\recursive\HumanTest.java
+[2026-12-02 16:09:11] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\recursive\Human_WithArrayOfChildrenTest.java
+[2026-12-02 16:09:11] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\representer\DumpStackTraceTest.java
+[2026-12-02 16:09:11] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\representer\FilterPropertyToDumpTest.java
+[2026-12-02 16:09:11] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\representer\RepresenterTest.java
+[2026-12-02 16:09:12] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\representer\RepresentFieldTest.java
+[2026-12-02 16:09:12] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\representer\RepresentIterableTest.java
+[2026-12-02 16:09:12] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\representer\RepresentTest.java
+[2026-12-02 16:09:12] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\representer\SafeRepresenterTest.java
+[2026-12-02 16:09:12] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\representer\WrongJavaBean.java
+[2026-12-02 16:09:12] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\resolver\ImplicitResolverTest.java
+[2026-12-02 16:09:12] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\resolver\ResolverTest.java
+[2026-12-02 16:09:13] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\resolver\ResolverTupleTest.java
+[2026-12-02 16:09:13] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\ruby\RubyTest.java
+[2026-12-02 16:09:13] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\ruby\TestObject.java
+[2026-12-02 16:09:13] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\ruby\Sub1.java
+[2026-12-02 16:09:13] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\ruby\Sub2.java
+[2026-12-02 16:09:13] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\scanner\ConstantTest.java
+[2026-12-02 16:09:13] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\scanner\ScannerImplTest.java
+[2026-12-02 16:09:13] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\scanner\SimpleKeyTest.java
+[2026-12-02 16:09:13] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\serialization\TransientValuesTest.java
+[2026-12-02 16:09:13] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\serializer\AnchorGeneratorTest.java
+[2026-12-02 16:09:13] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\serializer\SerializerTest.java
+[2026-12-02 16:09:13] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\stress\ParallelTest.java
+[2026-12-02 16:09:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\stress\StressEmitterTest.java
+[2026-12-02 16:09:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\stress\StressTest.java
+[2026-12-02 16:09:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\tokens\AliasTokenTest.java
+[2026-12-02 16:09:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\tokens\AnchorTokenTest.java
+[2026-12-02 16:09:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\tokens\BlockEndTokenTest.java
+[2026-12-02 16:09:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\tokens\BlockEntryTokenTest.java
+[2026-12-02 16:09:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\tokens\BlockSequenceStartTokenTest.java
+[2026-12-02 16:09:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\tokens\DirectiveTokenTest.java
+[2026-12-02 16:09:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\tokens\DocumentEndTokenTest.java
+[2026-12-02 16:09:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\tokens\DocumentStartTokenTest.java
+[2026-12-02 16:09:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\tokens\FlowEntryTokenTest.java
+[2026-12-02 16:09:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\tokens\FlowMappingStartTokenTest.java
+[2026-12-02 16:09:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\tokens\FlowSequenceStartTokenTest.java
+[2026-12-02 16:09:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\tokens\StreamStartTokenTest.java
+[2026-12-02 16:09:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\tokens\TagTokenTest.java
+[2026-12-02 16:09:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\tokens\TokenTest.java
+[2026-12-02 16:09:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\TypeDescriptionTest.java
+[2026-12-02 16:09:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\types\AbstractTest.java
+[2026-12-02 16:09:14] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\types\BinaryTagTest.java
+[2026-12-02 16:09:15] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\types\BoolTagTest.java
+[2026-12-02 16:09:15] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\types\FloatTagTest.java
+[2026-12-02 16:09:15] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\types\IntTagTest.java
+[2026-12-02 16:09:15] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\types\MapTagTest.java
+[2026-12-02 16:09:15] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\types\MergeTagTest.java
+[2026-12-02 16:09:15] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\types\NullTagTest.java
+[2026-12-02 16:09:15] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\types\OmapTagTest.java
+[2026-12-02 16:09:15] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\types\PairsTagTest.java
+[2026-12-02 16:09:15] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\types\SeqTagTest.java
+[2026-12-02 16:09:16] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\types\SetTagTest.java
+[2026-12-02 16:09:16] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\types\StrTagTest.java
+[2026-12-02 16:09:16] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\types\TimestampTagTest.java
+[2026-12-02 16:09:16] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\types\ValueTagTest.java
+[2026-12-02 16:09:16] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\Util.java
+[2026-12-02 16:09:16] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\util\ArrayStackTest.java
+[2026-12-02 16:09:16] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\util\ArrayUtilsTest.java
+[2026-12-02 16:09:16] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\util\UriEncoderTest.java
+[2026-12-02 16:09:16] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\YamlComposeTest.java
+[2026-12-02 16:09:16] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\YamlCreator.java
+[2026-12-02 16:09:17] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\YamlDocument.java
+[2026-12-02 16:09:17] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\YamlParseTest.java
+[2026-12-02 16:09:17] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\YamlStream.java
+[2026-12-02 16:09:17] [javac-extractor-13568] Processing file E:\SnakeYAML\snakeyaml\src\test\java\org\yaml\snakeyaml\YamlTest.java
+[2026-12-02 16:09:17] [javac-extractor-13568] Classpath entries inferred from used external package names:
+[2026-12-02 16:09:17] [javac-extractor-13568] E:\SnakeYAML\database\working\jars\org\joda\joda-convert\2.2.3\joda-convert-2.2.3.jar
+[2026-12-02 16:09:17] [javac-extractor-13568] Javac init time: 81.9s
+[2026-12-02 16:09:17] [javac-extractor-13568] Javac attr time: 4.0s
+[2026-12-02 16:09:17] [javac-extractor-13568] Extractor time: 103.3s
+[2026-12-02 16:09:17] [javac-extractor-13568] Other time: 3.0s
+[2026-12-02 16:09:17] [javac-extractor-13568] Total time: 192.1s
+[2026-12-02 16:09:17] [javac-extractor-13568] [ERROR] 58 errors were reported by javac.

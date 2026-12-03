@@ -1,0 +1,47 @@
+---
+sourceLocationPrefix: E:\SnakeYAML\snakeyaml
+baselineLinesOfCode: 38638
+unicodeNewlines: false
+columnKind: utf16
+primaryLanguage: java
+inProgress:
+  primaryLanguage: java
+  installedExtractors:
+    actions:
+     - C:/Users/Perum/Downloads/codeql-win64/codeql/actions
+    cpp:
+     - C:/Users/Perum/Downloads/codeql-win64/codeql/cpp
+    csharp:
+     - C:/Users/Perum/Downloads/codeql-win64/codeql/csharp
+    csv:
+     - C:/Users/Perum/Downloads/codeql-win64/codeql/csv
+    go:
+     - C:/Users/Perum/Downloads/codeql-win64/codeql/go
+    html:
+     - C:/Users/Perum/Downloads/codeql-win64/codeql/html
+    java:
+     - C:/Users/Perum/Downloads/codeql-win64/codeql/java
+    javascript:
+     - C:/Users/Perum/Downloads/codeql-win64/codeql/javascript
+    properties:
+     - C:/Users/Perum/Downloads/codeql-win64/codeql/properties
+    python:
+     - C:/Users/Perum/Downloads/codeql-win64/codeql/python
+    ruby:
+     - C:/Users/Perum/Downloads/codeql-win64/codeql/ruby
+    rust:
+     - C:/Users/Perum/Downloads/codeql-win64/codeql/rust
+    swift:
+     - C:/Users/Perum/Downloads/codeql-win64/codeql/swift
+    xml:
+     - C:/Users/Perum/Downloads/codeql-win64/codeql/xml
+    yaml:
+     - C:/Users/Perum/Downloads/codeql-win64/codeql/yaml
+creationMetadata:
+  sha: 7b8b171c0dbfa8af665c24a63d91f2b185b8701b
+  cliVersion: 2.27.6
+  creationTime: 2026-12-02T19:51:05.784335300Z
+buildMode: autobuild
+overlayBaseDatabase: false
+overlayDatabase: false
+finalised: false

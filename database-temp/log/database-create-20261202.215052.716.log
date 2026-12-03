@@ -1,0 +1,807 @@
+[2026-12-02 21:50:52] This is codeql database create --language=java --build-mode=autobuild E:\SnakeYAML\database-temp -s E:\SnakeYAML\snakeyaml --overwrite
+[2026-12-02 21:50:52] Log file was started late.
+[2026-12-02 21:50:52] [PROGRESS] database create> Initializing database at E:\SnakeYAML\database-temp.
+[2026-12-02 21:50:52] Running plumbing command: codeql database init --overwrite --language=java --extractor-options-verbosity=1 --qlconfig-file=E:\SnakeYAML\snakeyaml\qlconfig.yml --build-mode=autobuild --source-root=E:\SnakeYAML\snakeyaml --allow-missing-source-root=false --allow-already-existing -- E:\SnakeYAML\database-temp
+[2026-12-02 21:50:52] Calling plumbing command: codeql resolve languages --extractor-options-verbosity=1 --format=betterjson
+[2026-12-02 21:50:53] [DETAILS] resolve languages> Scanning for [codeql-extractor.yml] from C:\Users\Perum\Downloads\codeql-win64\codeql\.codeqlmanifest.json
+[2026-12-02 21:50:53] [DETAILS] resolve languages> Parsing C:\Users\Perum\Downloads\codeql-win64\codeql\actions\codeql-extractor.yml.
+[2026-12-02 21:50:54] [DETAILS] resolve languages> Parsing C:\Users\Perum\Downloads\codeql-win64\codeql\cpp\codeql-extractor.yml.
+[2026-12-02 21:50:54] [DETAILS] resolve languages> Parsing C:\Users\Perum\Downloads\codeql-win64\codeql\csharp\codeql-extractor.yml.
+[2026-12-02 21:50:54] [DETAILS] resolve languages> Parsing C:\Users\Perum\Downloads\codeql-win64\codeql\csv\codeql-extractor.yml.
+[2026-12-02 21:50:54] [DETAILS] resolve languages> Parsing C:\Users\Perum\Downloads\codeql-win64\codeql\go\codeql-extractor.yml.
+[2026-12-02 21:50:54] [DETAILS] resolve languages> Parsing C:\Users\Perum\Downloads\codeql-win64\codeql\html\codeql-extractor.yml.
+[2026-12-02 21:50:54] [DETAILS] resolve languages> Parsing C:\Users\Perum\Downloads\codeql-win64\codeql\java\codeql-extractor.yml.
+[2026-12-02 21:50:54] [DETAILS] resolve languages> Parsing C:\Users\Perum\Downloads\codeql-win64\codeql\javascript\codeql-extractor.yml.
+[2026-12-02 21:50:54] [DETAILS] resolve languages> Parsing C:\Users\Perum\Downloads\codeql-win64\codeql\properties\codeql-extractor.yml.
+[2026-12-02 21:50:54] [DETAILS] resolve languages> Parsing C:\Users\Perum\Downloads\codeql-win64\codeql\python\codeql-extractor.yml.
+[2026-12-02 21:50:54] [DETAILS] resolve languages> Parsing C:\Users\Perum\Downloads\codeql-win64\codeql\ruby\codeql-extractor.yml.
+[2026-12-02 21:50:54] [DETAILS] resolve languages> Parsing C:\Users\Perum\Downloads\codeql-win64\codeql\rust\codeql-extractor.yml.
+[2026-12-02 21:50:54] [DETAILS] resolve languages> Parsing C:\Users\Perum\Downloads\codeql-win64\codeql\swift\codeql-extractor.yml.
+[2026-12-02 21:50:54] [DETAILS] resolve languages> Parsing C:\Users\Perum\Downloads\codeql-win64\codeql\xml\codeql-extractor.yml.
+[2026-12-02 21:50:54] [DETAILS] resolve languages> Parsing C:\Users\Perum\Downloads\codeql-win64\codeql\yaml\codeql-extractor.yml.
+[2026-12-02 21:50:54] Plumbing command codeql resolve languages completed:
+                      {
+                        "aliases" : {
+                          "c" : "cpp",
+                          "c++" : "cpp",
+                          "c-c++" : "cpp",
+                          "c-cpp" : "cpp",
+                          "c#" : "csharp",
+                          "java-kotlin" : "java",
+                          "kotlin" : "java",
+                          "javascript-typescript" : "javascript",
+                          "typescript" : "javascript"
+                        },
+                        "extractors" : {
+                          "actions" : [
+                            {
+                              "extractor_root" : "C:\\Users\\Perum\\Downloads\\codeql-win64\\codeql\\actions",
+                              "extractor_options" : { }
+                            }
+                          ],
+                          "cpp" : [
+                            {
+                              "extractor_root" : "C:\\Users\\Perum\\Downloads\\codeql-win64\\codeql\\cpp",
+                              "extractor_options" : {
+                                "scale_timeouts" : {
+                                  "title" : "Value to scale compiler introspection timeouts with",
+                                  "description" : "The extractor attempts to determine what compiler the source code being extracted is compiled with. To this end the extractor makes additional calls to the compiler, some of which are expected to return within a certain fixed time (either 10s or 15s). On some systems that are under high load this time might be too short, and can be scaled up using this option.\n",
+                                  "type" : "string",
+                                  "pattern" : "[0-9]+"
+                                },
+                                "log_verbosity" : {
+                                  "title" : "Verbosity of the extractor logging",
+                                  "description" : "Set the verbosity of the extractor logging to 'quiet' (0), 'normal' (1), 'chatty' (2), or 'noisy' (3). The default is 'normal'.\n",
+                                  "type" : "string",
+                                  "pattern" : "[0-3]"
+                                }
+                              }
+                            }
+                          ],
+                          "csharp" : [
+                            {
+                              "extractor_root" : "C:\\Users\\Perum\\Downloads\\codeql-win64\\codeql\\csharp",
+                              "extractor_options" : {
+                                "trap" : {
+                                  "title" : "Options pertaining to TRAP.",
+                                  "description" : "Options pertaining to TRAP.",
+                                  "type" : "object",
+                                  "properties" : {
+                                    "compression" : {
+                                      "title" : "Controls compression for the TRAP files written by the extractor.",
+                                      "description" : "This option is only intended for use in debugging the extractor. Accepted values are 'brotli' (the default, to write brotli-compressed TRAP), 'gzip', and 'none' (to write uncompressed TRAP).\n",
+                                      "type" : "string",
+                                      "pattern" : "^(none|gzip|brotli)$"
+                                    }
+                                  }
+                                },
+                                "buildless" : {
+                                  "title" : "DEPRECATED - Whether to use buildless (standalone) extraction.",
+                                  "description" : "DEPRECATED: Use `--build-mode none` instead.\nA value indicating, which type of extraction the autobuilder should perform. If 'true', then the standalone extractor will be used, otherwise tracing extraction will be performed. The default is 'false'. Note that buildless extraction will generally yield less accurate analysis results, and should only be used in cases where it is not possible to build the code (for example if it uses inaccessible dependencies).\n",
+                                  "type" : "string",
+                                  "pattern" : "^(false|true)$"
+                                },
+                                "logging" : {
+                                  "title" : "Options pertaining to logging.",
+                                  "description" : "Options pertaining to logging.",
+                                  "type" : "object",
+                                  "properties" : {
+                                    "verbosity" : {
+                                      "title" : "Extractor logging verbosity level.",
+                                      "description" : "Controls the level of verbosity of the extractor. The supported levels are (in order of increasing verbosity):\n  - off\n  - errors\n  - warnings\n  - info or progress\n  - debug or progress+\n  - trace or progress++\n  - progress+++\n",
+                                      "type" : "string",
+                                      "pattern" : "^(off|errors|warnings|(info|progress)|(debug|progress\\+)|(trace|progress\\+\\+)|progress\\+\\+\\+)$"
+                                    }
+                                  }
+                                },
+                                "binlog" : {
+                                  "title" : "Binlog",
+                                  "description" : "[EXPERIMENTAL] The value is a path to the MsBuild binary log file that should be extracted. This option only works when `--build-mode none` is also specified.\n",
+                                  "type" : "array"
+                                },
+                                "buildless_dependency_dir" : {
+                                  "title" : "The path where buildless (standalone) extraction should keep dependencies.",
+                                  "description" : "If set, the buildless (standalone) extractor will store dependencies in this directory.\n",
+                                  "type" : "string"
+                                }
+                              }
+                            }
+                          ],
+                          "csv" : [
+                            {
+                              "extractor_root" : "C:\\Users\\Perum\\Downloads\\codeql-win64\\codeql\\csv"
+                            }
+                          ],
+                          "go" : [
+                            {
+                              "extractor_root" : "C:\\Users\\Perum\\Downloads\\codeql-win64\\codeql\\go",
+                              "extractor_options" : {
+                                "extract_tests" : {
+                                  "title" : "Whether to include Go test files in the CodeQL database.",
+                                  "description" : "A value indicating whether Go test files should be included in the CodeQL database. The default is 'false'.\n",
+                                  "type" : "string",
+                                  "pattern" : "^(false|true)$"
+                                },
+                                "extract_vendor_dirs" : {
+                                  "title" : "Whether to include Go vendor directories in the CodeQL database.",
+                                  "description" : "A value indicating whether Go vendor directories should be included in the CodeQL database. The default is 'false'.\n",
+                                  "type" : "string",
+                                  "pattern" : "^(false|true)$"
+                                }
+                              }
+                            }
+                          ],
+                          "html" : [
+                            {
+                              "extractor_root" : "C:\\Users\\Perum\\Downloads\\codeql-win64\\codeql\\html"
+                            }
+                          ],
+                          "java" : [
+                            {
+                              "extractor_root" : "C:\\Users\\Perum\\Downloads\\codeql-win64\\codeql\\java",
+                              "extractor_options" : {
+                                "exclude" : {
+                                  "title" : "A glob excluding files from analysis.",
+                                  "description" : "A glob indicating what files to exclude from the analysis. This accepts glob patterns that are supported by Java's 'getPathMatcher' implementation.\n",
+                                  "type" : "string"
+                                },
+                                "add_prefer_source" : {
+                                  "title" : "Whether to always prefer source files over class files.",
+                                  "description" : "A value indicating whether source files should be preferred over class files. If set to 'true', the extraction adds '-Xprefer:source' to the javac command line. If set to 'false', the extraction uses the default javac behavior ('-Xprefer:newer'). The default is 'true'.\n",
+                                  "type" : "string",
+                                  "pattern" : "^(false|true)$"
+                                },
+                                "buildless" : {
+                                  "title" : "Whether to use buildless (standalone) extraction (experimental).",
+                                  "description" : "A value indicating, which type of extraction the autobuilder should perform. If 'true', then the standalone extractor will be used, otherwise tracing extraction will be performed. The default is 'false'. Note that buildless extraction will generally yield less accurate analysis results, and should only be used in cases where it is not possible to build the code (for example if it uses inaccessible dependencies).\n",
+                                  "type" : "string",
+                                  "pattern" : "^(false|true)$"
+                                },
+                                "buildless_dependency_dir" : {
+                                  "title" : "The path where buildless (standalone) extraction should keep dependencies.",
+                                  "description" : "If set, the buildless (standalone) extractor will store dependencies in this directory.\n",
+                                  "type" : "string"
+                                },
+                                "minimize_dependency_jars" : {
+                                  "title" : "Whether to rewrite and minimize downloaded JAR dependencies (experimental).",
+                                  "description" : "If 'true', JAR dependencies downloaded during extraction will be rewritten to remove unneeded data, such as method bodies. The default is 'false'.\n",
+                                  "type" : "string",
+                                  "pattern" : "^(false|true)$"
+                                }
+                              }
+                            }
+                          ],
+                          "javascript" : [
+                            {
+                              "extractor_root" : "C:\\Users\\Perum\\Downloads\\codeql-win64\\codeql\\javascript",
+                              "extractor_options" : {
+                                "skip_types" : {
+                                  "title" : "Skip type extraction for TypeScript",
+                                  "description" : "Whether to skip the extraction of types in a TypeScript application",
+                                  "type" : "string",
+                                  "pattern" : "^(false|true)$"
+                                }
+                              }
+                            }
+                          ],
+                          "properties" : [
+                            {
+                              "extractor_root" : "C:\\Users\\Perum\\Downloads\\codeql-win64\\codeql\\properties"
+                            }
+                          ],
+                          "python" : [
+                            {
+                              "extractor_root" : "C:\\Users\\Perum\\Downloads\\codeql-win64\\codeql\\python",
+                              "extractor_options" : {
+                                "logging" : {
+                                  "title" : "Options pertaining to logging.",
+                                  "description" : "Options pertaining to logging.",
+                                  "type" : "object",
+                                  "properties" : {
+                                    "verbosity" : {
+                                      "title" : "Python extractor logging verbosity level.",
+                                      "description" : "Controls the level of verbosity of the CodeQL Python extractor.\nThe supported levels are (in order of increasing verbosity):\n\n  - off\n  - errors\n  - warnings\n  - info or progress\n  - debug or progress+\n  - trace or progress++\n  - progress+++\n",
+                                      "type" : "string",
+                                      "pattern" : "^(off|errors|warnings|(info|progress)|(debug|progress\\+)|(trace|progress\\+\\+)|progress\\+\\+\\+)$"
+                                    }
+                                  }
+                                },
+                                "python_executable_name" : {
+                                  "title" : "Controls the name of the Python executable used by the Python extractor.",
+                                  "description" : "The Python extractor uses platform-dependent heuristics to determine the name of the Python executable to use. Specifying a value for this option overrides the name of the Python executable used by the extractor. Accepted values are py, python and python3. Use this setting with caution, the Python extractor requires Python 3 to run.\n",
+                                  "type" : "string",
+                                  "pattern" : "^(py|python|python3)$"
+                                }
+                              }
+                            }
+                          ],
+                          "ruby" : [
+                            {
+                              "extractor_root" : "C:\\Users\\Perum\\Downloads\\codeql-win64\\codeql\\ruby",
+                              "extractor_options" : {
+                                "trap" : {
+                                  "title" : "Options pertaining to TRAP.",
+                                  "description" : "Options pertaining to TRAP.",
+                                  "type" : "object",
+                                  "properties" : {
+                                    "compression" : {
+                                      "title" : "Controls compression for the TRAP files written by the extractor.",
+                                      "description" : "This option is only intended for use in debugging the extractor. Accepted values are 'gzip' (the default, to write gzip-compressed TRAP) 'zstd' (to write Zstandard-compressed TRAP) and 'none' (to write uncompressed TRAP).\n",
+                                      "type" : "string",
+                                      "pattern" : "^(none|gzip|zstd)$"
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          ],
+                          "rust" : [
+                            {
+                              "extractor_root" : "C:\\Users\\Perum\\Downloads\\codeql-win64\\codeql\\rust",
+                              "extractor_options" : {
+                                "trap" : {
+                                  "title" : "Options pertaining to TRAP.",
+                                  "description" : "Options pertaining to TRAP.",
+                                  "type" : "object",
+                                  "properties" : {
+                                    "compression" : {
+                                      "title" : "Controls compression for the TRAP files written by the extractor.",
+                                      "description" : "This option is only intended for use in debugging the extractor. Accepted values are 'gzip' (to write gzip-compressed TRAP) 'zstd' (the default, to write Zstandard-compressed TRAP) and 'none' (to write uncompressed TRAP).\n",
+                                      "type" : "string",
+                                      "pattern" : "^(none|gzip|zstd)$"
+                                    }
+                                  }
+                                },
+                                "cargo_target_dir" : {
+                                  "title" : "Directory to use for cargo output files.",
+                                  "description" : "This value is an optional path to use as `CARGO_TARGET_DIR` for the internal cargo commands the extractor uses. Pointing it to a persistent directory may reduce execution time of consecutive extractor runs. By default, a new scratch directory is used for each extraction, while qltests use the test's `target` directory so artifacts can be reused across runs.\n",
+                                  "type" : "string"
+                                },
+                                "cargo_target" : {
+                                  "title" : "Target architecture",
+                                  "description" : "Target architecture to use for analysis, analogous to `cargo --target`. By default the host architecture is used.\n",
+                                  "type" : "string"
+                                },
+                                "cargo_features" : {
+                                  "title" : "Cargo features to turn on",
+                                  "description" : "Comma-separated list of features to turn on. By default all features are enabled. If any features are specified, then only those features are enabled. The `default` feature must be explicitly specified if only default features are desired. Can be repeated.\n",
+                                  "type" : "array"
+                                },
+                                "cargo_cfg_overrides" : {
+                                  "title" : "Cargo cfg overrides",
+                                  "description" : "Comma-separated list of cfg settings to enable, or disable if prefixed with `-`. Can be repeated.\n",
+                                  "type" : "array"
+                                },
+                                "logging" : {
+                                  "title" : "Options pertaining to logging.",
+                                  "description" : "Options pertaining to logging.",
+                                  "type" : "object",
+                                  "properties" : {
+                                    "verbosity" : {
+                                      "title" : "Extractor logging verbosity level.",
+                                      "description" : "Controls the level of verbosity of the extractor. The supported levels are (in order of increasing verbosity):\n  - off\n  - errors\n  - warnings\n  - info or progress\n  - debug or progress+\n  - trace or progress++\n  - progress+++\n",
+                                      "type" : "string",
+                                      "pattern" : "^(off|errors|warnings|(info|progress)|(debug|progress\\+)|(trace|progress\\+\\+)|progress\\+\\+\\+)$"
+                                    },
+                                    "flamegraph" : {
+                                      "title" : "[Experimental] File path for write flame graph log",
+                                      "description" : "Collect flame graph data using the `tracing-flame` crate. To render a flame graph or chart, run the `inferno-flamegraph` command. See also: https://crates.io/crates/tracing-flame\n",
+                                      "type" : "string"
+                                    }
+                                  }
+                                },
+                                "extract_dependencies_as_source" : {
+                                  "title" : "Extract dependencies as source code",
+                                  "description" : "Extract the full source code of dependencies instead of only extracting signatures.\n",
+                                  "type" : "string",
+                                  "pattern" : "^(false|true)$"
+                                }
+                              }
+                            }
+                          ],
+                          "swift" : [
+                            {
+                              "extractor_root" : "C:\\Users\\Perum\\Downloads\\codeql-win64\\codeql\\swift"
+                            }
+                          ],
+                          "xml" : [
+                            {
+                              "extractor_root" : "C:\\Users\\Perum\\Downloads\\codeql-win64\\codeql\\xml"
+                            }
+                          ],
+                          "yaml" : [
+                            {
+                              "extractor_root" : "C:\\Users\\Perum\\Downloads\\codeql-win64\\codeql\\yaml"
+                            }
+                          ]
+                        }
+                      }
+[2026-12-02 21:50:54] [PROGRESS] database init> Calculating baseline information in E:\SnakeYAML\snakeyaml
+[2026-12-02 21:50:54] [SPAMMY] database init> Ignoring the following directories when processing baseline information: .git, .hg, .svn.
+[2026-12-02 21:50:54] [DETAILS] database init> Running command in E:\SnakeYAML\snakeyaml: C:\Users\Perum\Downloads\codeql-win64\codeql\tools\win64\scc.exe --no-config --by-file --exclude-dir .git,.hg,.svn --format json --no-large --no-min .
+[2026-12-02 21:51:02] Using configure-baseline script C:\Users\Perum\Downloads\codeql-win64\codeql\actions\tools\configure-baseline.cmd.
+[2026-12-02 21:51:02] [PROGRESS] database init> Running command in E:\SnakeYAML\snakeyaml: [C:\Users\Perum\Downloads\codeql-win64\codeql\actions\tools\configure-baseline.cmd]
+[2026-12-02 21:51:03] [SPAMMY] database init> Ignored an additional 206 files when processing baseline information for YAML due to paths and paths-ignore configuration.
+[2026-12-02 21:51:03] [SPAMMY] database init> Found 662 baseline files for java.
+[2026-12-02 21:51:03] [SPAMMY] database init> Found 1 baseline files for actions.
+[2026-12-02 21:51:03] [PROGRESS] database init> Calculated baseline information for languages: actions, java (8.5s).
+[2026-12-02 21:51:03] [SPAMMY] database init> Selected JGit Git client for E:\SnakeYAML\snakeyaml because the repository uses SHA-1 object format.
+[2026-12-02 21:51:05] [PROGRESS] database init> Resolving extractor java.
+[2026-12-02 21:51:05] [DETAILS] database init> Found candidate extractor root for java: C:\Users\Perum\Downloads\codeql-win64\codeql\java.
+[2026-12-02 21:51:05] [PROGRESS] database init> Successfully loaded extractor Java/Kotlin (java) from C:\Users\Perum\Downloads\codeql-win64\codeql\java.
+[2026-12-02 21:51:05] [PROGRESS] database init> Created skeleton CodeQL database at E:\SnakeYAML\database-temp. This in-progress database is ready to be populated by an extractor.
+[2026-12-02 21:51:06] Plumbing command codeql database init completed.
+[2026-12-02 21:51:06] Using autobuild script C:\Users\Perum\Downloads\codeql-win64\codeql\java\tools\autobuild.cmd.
+[2026-12-02 21:51:06] [DETAILS] database create> Detected autobuild command for Java/Kotlin: C:\Users\Perum\Downloads\codeql-win64\codeql\java\tools\autobuild.cmd.
+[2026-12-02 21:51:06] [PROGRESS] database create> Running build command: [C:\Users\Perum\Downloads\codeql-win64\codeql\java\tools\autobuild.cmd]
+[2026-12-02 21:51:06] Running plumbing command: codeql database trace-command --working-dir=E:\SnakeYAML\snakeyaml --index-traceless-dbs --no-db-cluster -- E:\SnakeYAML\database-temp C:\Users\Perum\Downloads\codeql-win64\codeql\java\tools\autobuild.cmd
+[2026-12-02 21:51:06] [PROGRESS] database trace-command> Running command in E:\SnakeYAML\snakeyaml: [C:\Users\Perum\Downloads\codeql-win64\codeql\java\tools\autobuild.cmd]
+[2026-12-02 21:51:12] [build-stdout] [2026-12-02 21:51:12] Build directory is .
+[2026-12-02 21:51:13] [build-stderr] WARNING: A restricted method in java.lang.System has been called
+[2026-12-02 21:51:13] [build-stderr] WARNING: java.lang.System::load has been called by com.semmle.util.files.SubstResolver in an unnamed module (file:/C:/Users/Perum/Downloads/codeql-win64/codeql/java/tools/autobuild-fat.jar)
+[2026-12-02 21:51:13] [build-stderr] WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+[2026-12-02 21:51:13] [build-stderr] WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+[2026-12-02 21:51:13] [build-stdout] [2026-12-02 21:51:13] Found 1 POM files to scan for Java version
+[2026-12-02 21:51:13] [build-stdout] [2026-12-02 21:51:13] Found POM: E:\SnakeYAML\snakeyaml\.\pom.xml
+[2026-12-02 21:51:14] [build-stdout] [2026-12-02 21:51:14] POM E:\SnakeYAML\snakeyaml\.\pom.xml uses Java 9
+[2026-12-02 21:51:14] [build-stdout] [2026-12-02 21:51:14] Selected Java version 9 (highest across all pom files)
+[2026-12-02 21:51:14] [build-stdout] [2026-12-02 21:51:14] Found no Java toolchains in a toolchains file, inspecting environment variables...
+[2026-12-02 21:51:14] [build-stdout] [2026-12-02 21:51:14] [WARN] Project targets Java 9. Tried to find JDK 17+ anyway for improved plugin compatibility but failed; will try to find JDK 9+
+[2026-12-02 21:51:14] [build-stdout] [2026-12-02 21:51:14] [WARN] No JDK 9 or higher found in toolchains, Maven will use system default
+[2026-12-02 21:51:14] [build-stdout] [2026-12-02 21:51:14] [autobuild] > E:\SnakeYAML\snakeyaml\.\mvnw.cmd clean package -f pom.xml -B -V -e -Dfindbugs.skip -Dcheckstyle.skip -Dpmd.skip=true -Dspotbugs.skip -Denforcer.skip -Dmaven.javadoc.skip -DskipTests -Dmaven.test.skip.exec -Dlicense.skip=true -Drat.skip=true -Dspotless.check.skip=true
+[2026-12-02 21:52:39] [build-stdout] [2026-12-02 21:52:39] [autobuild] Apache Maven 3.8.4 (9b656c72d54e5bacbed989b64718c159fe39b537)
+[2026-12-02 21:52:39] [build-stdout] [2026-12-02 21:52:39] [autobuild] Maven home: C:\Users\Perum\.m2\wrapper\dists\apache-maven-3.8.4\a26317d321a228acdab75c7f2e01ceaf
+[2026-12-02 21:52:39] [build-stdout] [2026-12-02 21:52:39] [autobuild] Java version: 1.8.0_503, vendor: Oracle Corporation, runtime: C:\Program Files\Java\jre1.8.0_503
+[2026-12-02 21:52:39] [build-stdout] [2026-12-02 21:52:39] [autobuild] Default locale: en_GB, platform encoding: Cp1252
+[2026-12-02 21:52:39] [build-stdout] [2026-12-02 21:52:39] [autobuild] OS name: "windows 10", version: "10.0", arch: "amd64", family: "windows"
+[2026-12-02 21:52:44] [build-stdout] [2026-12-02 21:52:44] [autobuild] [INFO] Error stacktraces are turned on.
+[2026-12-02 21:52:44] [build-stdout] [2026-12-02 21:52:44] [autobuild] [INFO] Scanning for projects...
+[2026-12-02 21:53:09] [build-stdout] [2026-12-02 21:53:09] [autobuild] [INFO] Inspecting build with total of 1 modules
+[2026-12-02 21:53:09] [build-stdout] [2026-12-02 21:53:09] [autobuild] [INFO] Installing Central Publishing features
+[2026-12-02 21:53:09] [build-stdout] [2026-12-02 21:53:09] [autobuild] [INFO] 
+[2026-12-02 21:53:09] [build-stdout] [2026-12-02 21:53:09] [autobuild] [INFO] -------------------------< org.yaml:snakeyaml >-------------------------
+[2026-12-02 21:53:09] [build-stdout] [2026-12-02 21:53:09] [autobuild] [INFO] Building SnakeYAML 2.8-SNAPSHOT
+[2026-12-02 21:53:09] [build-stdout] [2026-12-02 21:53:09] [autobuild] [INFO] -------------------------------[ bundle ]-------------------------------
+[2026-12-02 21:53:19] [build-stdout] [2026-12-02 21:53:19] [autobuild] [INFO] 
+[2026-12-02 21:53:19] [build-stdout] [2026-12-02 21:53:19] [autobuild] [INFO] --- maven-clean-plugin:2.5:clean (default-clean) @ snakeyaml ---
+[2026-12-02 21:53:20] [build-stdout] [2026-12-02 21:53:20] [autobuild] [INFO] 
+[2026-12-02 21:53:20] [build-stdout] [2026-12-02 21:53:20] [autobuild] [INFO] --- maven-enforcer-plugin:3.1.0:enforce (enforce-maven) @ snakeyaml ---
+[2026-12-02 21:53:24] [build-stdout] [2026-12-02 21:53:24] [autobuild] [INFO] Skipping Rule Enforcement.
+[2026-12-02 21:53:24] [build-stdout] [2026-12-02 21:53:24] [autobuild] [INFO] 
+[2026-12-02 21:53:24] [build-stdout] [2026-12-02 21:53:24] [autobuild] [INFO] --- formatter-maven-plugin:2.20.0:format (default) @ snakeyaml ---
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [WARNING] Error injecting: net.revelc.code.formatter.FormatterMojo
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] java.lang.TypeNotPresentException: Type net.revelc.code.formatter.FormatterMojo not present
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.eclipse.sisu.space.URLClassSpace.loadClass (URLClassSpace.java:147)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.eclipse.sisu.space.NamedClass.load (NamedClass.java:46)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.eclipse.sisu.space.AbstractDeferredClass.get (AbstractDeferredClass.java:48)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.ProviderInternalFactory.provision (ProviderInternalFactory.java:85)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.InternalFactoryToInitializableAdapter.provision (InternalFactoryToInitializableAdapter.java:57)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.ProviderInternalFactory$1.call (ProviderInternalFactory.java:66)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision (ProvisionListenerStackCallback.java:112)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision (ProvisionListenerStackCallback.java:127)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.ProvisionListenerStackCallback.provision (ProvisionListenerStackCallback.java:66)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.ProviderInternalFactory.circularGet (ProviderInternalFactory.java:61)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.InternalFactoryToInitializableAdapter.get (InternalFactoryToInitializableAdapter.java:47)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.InjectorImpl$1.get (InjectorImpl.java:1050)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.eclipse.sisu.inject.Guice4$1.get (Guice4.java:162)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.eclipse.sisu.inject.LazyBeanEntry.getValue (LazyBeanEntry.java:81)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.eclipse.sisu.plexus.LazyPlexusBean.getValue (LazyPlexusBean.java:51)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.DefaultPlexusContainer.lookup (DefaultPlexusContainer.java:263)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.DefaultPlexusContainer.lookup (DefaultPlexusContainer.java:255)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getConfiguredMojo (DefaultMavenPluginManager.java:520)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo (DefaultBuildPluginManager.java:124)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:210)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:156)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:148)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:117)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:81)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build (SingleThreadedBuilder.java:56)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.LifecycleStarter.execute (LifecycleStarter.java:128)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:305)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:192)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.DefaultMaven.execute (DefaultMaven.java:105)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.cli.MavenCli.execute (MavenCli.java:972)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.cli.MavenCli.doMain (MavenCli.java:293)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.cli.MavenCli.main (MavenCli.java:196)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at sun.reflect.NativeMethodAccessorImpl.invoke0 (Native Method)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at sun.reflect.NativeMethodAccessorImpl.invoke (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at sun.reflect.DelegatingMethodAccessorImpl.invoke (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at java.lang.reflect.Method.invoke (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced (Launcher.java:282)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.launcher.Launcher.launch (Launcher.java:225)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode (Launcher.java:406)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.launcher.Launcher.main (Launcher.java:347)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] Caused by: java.lang.UnsupportedClassVersionError: net/revelc/code/formatter/FormatterMojo has been compiled by a more recent version of the Java Runtime (class file version 55.0), this version of the Java Runtime only recognizes class file versions up to 52.0
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at java.lang.ClassLoader.defineClass1 (Native Method)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at java.lang.ClassLoader.defineClass (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at java.security.SecureClassLoader.defineClass (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at java.net.URLClassLoader.defineClass (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at java.net.URLClassLoader.access$100 (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at java.net.URLClassLoader$1.run (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at java.net.URLClassLoader$1.run (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at java.security.AccessController.doPrivileged (Native Method)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at java.net.URLClassLoader.findClass (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.realm.ClassRealm.loadClassFromSelf (ClassRealm.java:425)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.strategy.SelfFirstStrategy.loadClass (SelfFirstStrategy.java:42)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.realm.ClassRealm.unsynchronizedLoadClass (ClassRealm.java:271)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.realm.ClassRealm.loadClass (ClassRealm.java:247)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.realm.ClassRealm.loadClass (ClassRealm.java:239)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.eclipse.sisu.space.URLClassSpace.loadClass (URLClassSpace.java:139)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.eclipse.sisu.space.NamedClass.load (NamedClass.java:46)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.eclipse.sisu.space.AbstractDeferredClass.get (AbstractDeferredClass.java:48)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.ProviderInternalFactory.provision (ProviderInternalFactory.java:85)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.InternalFactoryToInitializableAdapter.provision (InternalFactoryToInitializableAdapter.java:57)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.ProviderInternalFactory$1.call (ProviderInternalFactory.java:66)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision (ProvisionListenerStackCallback.java:112)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision (ProvisionListenerStackCallback.java:127)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.ProvisionListenerStackCallback.provision (ProvisionListenerStackCallback.java:66)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.ProviderInternalFactory.circularGet (ProviderInternalFactory.java:61)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.InternalFactoryToInitializableAdapter.get (InternalFactoryToInitializableAdapter.java:47)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.InjectorImpl$1.get (InjectorImpl.java:1050)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.eclipse.sisu.inject.Guice4$1.get (Guice4.java:162)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.eclipse.sisu.inject.LazyBeanEntry.getValue (LazyBeanEntry.java:81)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.eclipse.sisu.plexus.LazyPlexusBean.getValue (LazyPlexusBean.java:51)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.DefaultPlexusContainer.lookup (DefaultPlexusContainer.java:263)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.DefaultPlexusContainer.lookup (DefaultPlexusContainer.java:255)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getConfiguredMojo (DefaultMavenPluginManager.java:520)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo (DefaultBuildPluginManager.java:124)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:210)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:156)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:148)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:117)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:81)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build (SingleThreadedBuilder.java:56)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.LifecycleStarter.execute (LifecycleStarter.java:128)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:305)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:192)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.DefaultMaven.execute (DefaultMaven.java:105)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.cli.MavenCli.execute (MavenCli.java:972)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.cli.MavenCli.doMain (MavenCli.java:293)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.cli.MavenCli.main (MavenCli.java:196)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at sun.reflect.NativeMethodAccessorImpl.invoke0 (Native Method)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at sun.reflect.NativeMethodAccessorImpl.invoke (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at sun.reflect.DelegatingMethodAccessorImpl.invoke (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at java.lang.reflect.Method.invoke (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced (Launcher.java:282)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.launcher.Launcher.launch (Launcher.java:225)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode (Launcher.java:406)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.launcher.Launcher.main (Launcher.java:347)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [INFO] ------------------------------------------------------------------------
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [INFO] BUILD FAILURE
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [INFO] ------------------------------------------------------------------------
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [INFO] Total time:  44.392 s
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [INFO] Finished at: 2026-12-02T21:53:29+02:00
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [INFO] ------------------------------------------------------------------------
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] Failed to execute goal net.revelc.code.formatter:formatter-maven-plugin:2.20.0:format (default) on project snakeyaml: Execution default of goal net.revelc.code.formatter:formatter-maven-plugin:2.20.0:format failed: Unable to load the mojo 'format' in the plugin 'net.revelc.code.formatter:formatter-maven-plugin:2.20.0' due to an API incompatibility: org.codehaus.plexus.component.repository.exception.ComponentLookupException: net/revelc/code/formatter/FormatterMojo has been compiled by a more recent version of the Java Runtime (class file version 55.0), this version of the Java Runtime only recognizes class file versions up to 52.0
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] -----------------------------------------------------
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] realm =    plugin>net.revelc.code.formatter:formatter-maven-plugin:2.20.0
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] strategy = org.codehaus.plexus.classworlds.strategy.SelfFirstStrategy
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[0] = file:/C:/Users/Perum/.m2/repository/net/revelc/code/formatter/formatter-maven-plugin/2.20.0/formatter-maven-plugin-2.20.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[1] = file:/C:/Users/Perum/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.13.3/jackson-annotations-2.13.3.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[2] = file:/C:/Users/Perum/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.13.3/jackson-core-2.13.3.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[3] = file:/C:/Users/Perum/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.13.3/jackson-databind-2.13.3.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[4] = file:/C:/Users/Perum/.m2/repository/com/google/guava/guava/31.1-jre/guava-31.1-jre.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[5] = file:/C:/Users/Perum/.m2/repository/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[6] = file:/C:/Users/Perum/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[7] = file:/C:/Users/Perum/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[8] = file:/C:/Users/Perum/.m2/repository/org/checkerframework/checker-qual/3.12.0/checker-qual-3.12.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[9] = file:/C:/Users/Perum/.m2/repository/com/google/errorprone/error_prone_annotations/2.11.0/error_prone_annotations-2.11.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[10] = file:/C:/Users/Perum/.m2/repository/com/google/j2objc/j2objc-annotations/1.3/j2objc-annotations-1.3.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[11] = file:/C:/Users/Perum/.m2/repository/commons-beanutils/commons-beanutils/1.9.4/commons-beanutils-1.9.4.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[12] = file:/C:/Users/Perum/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[13] = file:/C:/Users/Perum/.m2/repository/commons-collections/commons-collections/3.2.2/commons-collections-3.2.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[14] = file:/C:/Users/Perum/.m2/repository/net/revelc/code/formatter/jsdt-core/3.2.0/jsdt-core-3.2.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[15] = file:/C:/Users/Perum/.m2/repository/org/osgi/org.osgi.util.function/1.2.0/org.osgi.util.function-1.2.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[16] = file:/C:/Users/Perum/.m2/repository/org/osgi/osgi.annotation/8.1.0/osgi.annotation-8.1.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[17] = file:/C:/Users/Perum/.m2/repository/org/osgi/org.osgi.util.promise/1.2.0/org.osgi.util.promise-1.2.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[18] = file:/C:/Users/Perum/.m2/repository/org/osgi/org.osgi.service.prefs/1.1.2/org.osgi.service.prefs-1.1.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[19] = file:/C:/Users/Perum/.m2/repository/org/osgi/org.osgi.util.measurement/1.0.2/org.osgi.util.measurement-1.0.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[20] = file:/C:/Users/Perum/.m2/repository/org/osgi/org.osgi.util.position/1.0.1/org.osgi.util.position-1.0.1.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[21] = file:/C:/Users/Perum/.m2/repository/org/osgi/org.osgi.util.xml/1.0.2/org.osgi.util.xml-1.0.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[22] = file:/C:/Users/Perum/.m2/repository/net/revelc/code/formatter/xml-formatter/0.2.2/xml-formatter-0.2.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[23] = file:/C:/Users/Perum/.m2/repository/net/sourceforge/cssparser/cssparser/0.9.29/cssparser-0.9.29.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[24] = file:/C:/Users/Perum/.m2/repository/org/apache/commons/commons-digester3/3.2/commons-digester3-3.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[25] = file:/C:/Users/Perum/.m2/repository/cglib/cglib/2.2.2/cglib-2.2.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[26] = file:/C:/Users/Perum/.m2/repository/asm/asm/3.3.1/asm-3.3.1.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[27] = file:/C:/Users/Perum/.m2/repository/org/codehaus/plexus/plexus-resources/1.2.0/plexus-resources-1.2.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[28] = file:/C:/Users/Perum/.m2/repository/org/codehaus/plexus/plexus-utils/3.4.2/plexus-utils-3.4.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[29] = file:/C:/Users/Perum/.m2/repository/org/eclipse/jdt/org.eclipse.jdt.core/3.30.0/org.eclipse.jdt.core-3.30.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[30] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.resources/3.17.0/org.eclipse.core.resources-3.17.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[31] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.expressions/3.8.100/org.eclipse.core.expressions-3.8.100.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[32] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.runtime/3.25.0/org.eclipse.core.runtime-3.25.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[33] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.osgi/3.18.0/org.eclipse.osgi-3.18.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[34] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.equinox.common/3.16.100/org.eclipse.equinox.common-3.16.100.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[35] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.jobs/3.13.0/org.eclipse.core.jobs-3.13.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[36] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.equinox.registry/3.11.100/org.eclipse.equinox.registry-3.11.100.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[37] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.equinox.preferences/3.10.1/org.eclipse.equinox.preferences-3.10.1.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[38] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.contenttype/3.8.100/org.eclipse.core.contenttype-3.8.100.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[39] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.equinox.app/1.6.100/org.eclipse.equinox.app-1.6.100.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[40] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.filesystem/1.9.400/org.eclipse.core.filesystem-1.9.400.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[41] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.text/3.12.100/org.eclipse.text-3.12.100.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[42] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.commands/3.10.200/org.eclipse.core.commands-3.10.200.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[43] = file:/C:/Users/Perum/.m2/repository/org/jsoup/jsoup/1.15.2/jsoup-1.15.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] urls[44] = file:/C:/Users/Perum/.m2/repository/org/w3c/css/sac/1.3/sac-1.3.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] Number of foreign imports: 1
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] import: Entry[import  from realm ClassRealm[project>org.yaml:snakeyaml:2.8-SNAPSHOT, parent: ClassRealm[maven.api, parent: null]]]
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] 
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] -----------------------------------------------------
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] [ERROR] -> [Help 1]
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] org.apache.maven.lifecycle.LifecycleExecutionException: Failed to execute goal net.revelc.code.formatter:formatter-maven-plugin:2.20.0:format (default) on project snakeyaml: Execution default of goal net.revelc.code.formatter:formatter-maven-plugin:2.20.0:format failed: Unable to load the mojo 'format' in the plugin 'net.revelc.code.formatter:formatter-maven-plugin:2.20.0' due to an API incompatibility: org.codehaus.plexus.component.repository.exception.ComponentLookupException: net/revelc/code/formatter/FormatterMojo has been compiled by a more recent version of the Java Runtime (class file version 55.0), this version of the Java Runtime only recognizes class file versions up to 52.0
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] -----------------------------------------------------
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] realm =    plugin>net.revelc.code.formatter:formatter-maven-plugin:2.20.0
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] strategy = org.codehaus.plexus.classworlds.strategy.SelfFirstStrategy
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[0] = file:/C:/Users/Perum/.m2/repository/net/revelc/code/formatter/formatter-maven-plugin/2.20.0/formatter-maven-plugin-2.20.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[1] = file:/C:/Users/Perum/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.13.3/jackson-annotations-2.13.3.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[2] = file:/C:/Users/Perum/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.13.3/jackson-core-2.13.3.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[3] = file:/C:/Users/Perum/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.13.3/jackson-databind-2.13.3.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[4] = file:/C:/Users/Perum/.m2/repository/com/google/guava/guava/31.1-jre/guava-31.1-jre.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[5] = file:/C:/Users/Perum/.m2/repository/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[6] = file:/C:/Users/Perum/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[7] = file:/C:/Users/Perum/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[8] = file:/C:/Users/Perum/.m2/repository/org/checkerframework/checker-qual/3.12.0/checker-qual-3.12.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[9] = file:/C:/Users/Perum/.m2/repository/com/google/errorprone/error_prone_annotations/2.11.0/error_prone_annotations-2.11.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[10] = file:/C:/Users/Perum/.m2/repository/com/google/j2objc/j2objc-annotations/1.3/j2objc-annotations-1.3.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[11] = file:/C:/Users/Perum/.m2/repository/commons-beanutils/commons-beanutils/1.9.4/commons-beanutils-1.9.4.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[12] = file:/C:/Users/Perum/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[13] = file:/C:/Users/Perum/.m2/repository/commons-collections/commons-collections/3.2.2/commons-collections-3.2.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[14] = file:/C:/Users/Perum/.m2/repository/net/revelc/code/formatter/jsdt-core/3.2.0/jsdt-core-3.2.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[15] = file:/C:/Users/Perum/.m2/repository/org/osgi/org.osgi.util.function/1.2.0/org.osgi.util.function-1.2.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[16] = file:/C:/Users/Perum/.m2/repository/org/osgi/osgi.annotation/8.1.0/osgi.annotation-8.1.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[17] = file:/C:/Users/Perum/.m2/repository/org/osgi/org.osgi.util.promise/1.2.0/org.osgi.util.promise-1.2.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[18] = file:/C:/Users/Perum/.m2/repository/org/osgi/org.osgi.service.prefs/1.1.2/org.osgi.service.prefs-1.1.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[19] = file:/C:/Users/Perum/.m2/repository/org/osgi/org.osgi.util.measurement/1.0.2/org.osgi.util.measurement-1.0.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[20] = file:/C:/Users/Perum/.m2/repository/org/osgi/org.osgi.util.position/1.0.1/org.osgi.util.position-1.0.1.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[21] = file:/C:/Users/Perum/.m2/repository/org/osgi/org.osgi.util.xml/1.0.2/org.osgi.util.xml-1.0.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[22] = file:/C:/Users/Perum/.m2/repository/net/revelc/code/formatter/xml-formatter/0.2.2/xml-formatter-0.2.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[23] = file:/C:/Users/Perum/.m2/repository/net/sourceforge/cssparser/cssparser/0.9.29/cssparser-0.9.29.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[24] = file:/C:/Users/Perum/.m2/repository/org/apache/commons/commons-digester3/3.2/commons-digester3-3.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[25] = file:/C:/Users/Perum/.m2/repository/cglib/cglib/2.2.2/cglib-2.2.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[26] = file:/C:/Users/Perum/.m2/repository/asm/asm/3.3.1/asm-3.3.1.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[27] = file:/C:/Users/Perum/.m2/repository/org/codehaus/plexus/plexus-resources/1.2.0/plexus-resources-1.2.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[28] = file:/C:/Users/Perum/.m2/repository/org/codehaus/plexus/plexus-utils/3.4.2/plexus-utils-3.4.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[29] = file:/C:/Users/Perum/.m2/repository/org/eclipse/jdt/org.eclipse.jdt.core/3.30.0/org.eclipse.jdt.core-3.30.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[30] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.resources/3.17.0/org.eclipse.core.resources-3.17.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[31] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.expressions/3.8.100/org.eclipse.core.expressions-3.8.100.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[32] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.runtime/3.25.0/org.eclipse.core.runtime-3.25.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[33] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.osgi/3.18.0/org.eclipse.osgi-3.18.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[34] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.equinox.common/3.16.100/org.eclipse.equinox.common-3.16.100.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[35] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.jobs/3.13.0/org.eclipse.core.jobs-3.13.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[36] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.equinox.registry/3.11.100/org.eclipse.equinox.registry-3.11.100.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[37] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.equinox.preferences/3.10.1/org.eclipse.equinox.preferences-3.10.1.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[38] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.contenttype/3.8.100/org.eclipse.core.contenttype-3.8.100.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[39] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.equinox.app/1.6.100/org.eclipse.equinox.app-1.6.100.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[40] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.filesystem/1.9.400/org.eclipse.core.filesystem-1.9.400.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[41] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.text/3.12.100/org.eclipse.text-3.12.100.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[42] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.commands/3.10.200/org.eclipse.core.commands-3.10.200.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[43] = file:/C:/Users/Perum/.m2/repository/org/jsoup/jsoup/1.15.2/jsoup-1.15.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[44] = file:/C:/Users/Perum/.m2/repository/org/w3c/css/sac/1.3/sac-1.3.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] Number of foreign imports: 1
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] import: Entry[import  from realm ClassRealm[project>org.yaml:snakeyaml:2.8-SNAPSHOT, parent: ClassRealm[maven.api, parent: null]]]
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] -----------------------------------------------------
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:215)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:156)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:148)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:117)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:81)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build (SingleThreadedBuilder.java:56)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.LifecycleStarter.execute (LifecycleStarter.java:128)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:305)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:192)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.DefaultMaven.execute (DefaultMaven.java:105)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.cli.MavenCli.execute (MavenCli.java:972)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.cli.MavenCli.doMain (MavenCli.java:293)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.cli.MavenCli.main (MavenCli.java:196)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at sun.reflect.NativeMethodAccessorImpl.invoke0 (Native Method)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at sun.reflect.NativeMethodAccessorImpl.invoke (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at sun.reflect.DelegatingMethodAccessorImpl.invoke (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at java.lang.reflect.Method.invoke (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced (Launcher.java:282)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.launcher.Launcher.launch (Launcher.java:225)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode (Launcher.java:406)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.launcher.Launcher.main (Launcher.java:347)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] Caused by: org.apache.maven.plugin.PluginExecutionException: Execution default of goal net.revelc.code.formatter:formatter-maven-plugin:2.20.0:format failed: Unable to load the mojo 'format' in the plugin 'net.revelc.code.formatter:formatter-maven-plugin:2.20.0' due to an API incompatibility: org.codehaus.plexus.component.repository.exception.ComponentLookupException: net/revelc/code/formatter/FormatterMojo has been compiled by a more recent version of the Java Runtime (class file version 55.0), this version of the Java Runtime only recognizes class file versions up to 52.0
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] -----------------------------------------------------
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] realm =    plugin>net.revelc.code.formatter:formatter-maven-plugin:2.20.0
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] strategy = org.codehaus.plexus.classworlds.strategy.SelfFirstStrategy
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[0] = file:/C:/Users/Perum/.m2/repository/net/revelc/code/formatter/formatter-maven-plugin/2.20.0/formatter-maven-plugin-2.20.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[1] = file:/C:/Users/Perum/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.13.3/jackson-annotations-2.13.3.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[2] = file:/C:/Users/Perum/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.13.3/jackson-core-2.13.3.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[3] = file:/C:/Users/Perum/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.13.3/jackson-databind-2.13.3.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[4] = file:/C:/Users/Perum/.m2/repository/com/google/guava/guava/31.1-jre/guava-31.1-jre.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[5] = file:/C:/Users/Perum/.m2/repository/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[6] = file:/C:/Users/Perum/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[7] = file:/C:/Users/Perum/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[8] = file:/C:/Users/Perum/.m2/repository/org/checkerframework/checker-qual/3.12.0/checker-qual-3.12.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[9] = file:/C:/Users/Perum/.m2/repository/com/google/errorprone/error_prone_annotations/2.11.0/error_prone_annotations-2.11.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[10] = file:/C:/Users/Perum/.m2/repository/com/google/j2objc/j2objc-annotations/1.3/j2objc-annotations-1.3.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[11] = file:/C:/Users/Perum/.m2/repository/commons-beanutils/commons-beanutils/1.9.4/commons-beanutils-1.9.4.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[12] = file:/C:/Users/Perum/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[13] = file:/C:/Users/Perum/.m2/repository/commons-collections/commons-collections/3.2.2/commons-collections-3.2.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[14] = file:/C:/Users/Perum/.m2/repository/net/revelc/code/formatter/jsdt-core/3.2.0/jsdt-core-3.2.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[15] = file:/C:/Users/Perum/.m2/repository/org/osgi/org.osgi.util.function/1.2.0/org.osgi.util.function-1.2.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[16] = file:/C:/Users/Perum/.m2/repository/org/osgi/osgi.annotation/8.1.0/osgi.annotation-8.1.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[17] = file:/C:/Users/Perum/.m2/repository/org/osgi/org.osgi.util.promise/1.2.0/org.osgi.util.promise-1.2.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[18] = file:/C:/Users/Perum/.m2/repository/org/osgi/org.osgi.service.prefs/1.1.2/org.osgi.service.prefs-1.1.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[19] = file:/C:/Users/Perum/.m2/repository/org/osgi/org.osgi.util.measurement/1.0.2/org.osgi.util.measurement-1.0.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[20] = file:/C:/Users/Perum/.m2/repository/org/osgi/org.osgi.util.position/1.0.1/org.osgi.util.position-1.0.1.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[21] = file:/C:/Users/Perum/.m2/repository/org/osgi/org.osgi.util.xml/1.0.2/org.osgi.util.xml-1.0.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[22] = file:/C:/Users/Perum/.m2/repository/net/revelc/code/formatter/xml-formatter/0.2.2/xml-formatter-0.2.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[23] = file:/C:/Users/Perum/.m2/repository/net/sourceforge/cssparser/cssparser/0.9.29/cssparser-0.9.29.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[24] = file:/C:/Users/Perum/.m2/repository/org/apache/commons/commons-digester3/3.2/commons-digester3-3.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[25] = file:/C:/Users/Perum/.m2/repository/cglib/cglib/2.2.2/cglib-2.2.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[26] = file:/C:/Users/Perum/.m2/repository/asm/asm/3.3.1/asm-3.3.1.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[27] = file:/C:/Users/Perum/.m2/repository/org/codehaus/plexus/plexus-resources/1.2.0/plexus-resources-1.2.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[28] = file:/C:/Users/Perum/.m2/repository/org/codehaus/plexus/plexus-utils/3.4.2/plexus-utils-3.4.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[29] = file:/C:/Users/Perum/.m2/repository/org/eclipse/jdt/org.eclipse.jdt.core/3.30.0/org.eclipse.jdt.core-3.30.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[30] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.resources/3.17.0/org.eclipse.core.resources-3.17.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[31] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.expressions/3.8.100/org.eclipse.core.expressions-3.8.100.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[32] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.runtime/3.25.0/org.eclipse.core.runtime-3.25.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[33] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.osgi/3.18.0/org.eclipse.osgi-3.18.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[34] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.equinox.common/3.16.100/org.eclipse.equinox.common-3.16.100.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[35] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.jobs/3.13.0/org.eclipse.core.jobs-3.13.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[36] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.equinox.registry/3.11.100/org.eclipse.equinox.registry-3.11.100.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[37] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.equinox.preferences/3.10.1/org.eclipse.equinox.preferences-3.10.1.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[38] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.contenttype/3.8.100/org.eclipse.core.contenttype-3.8.100.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[39] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.equinox.app/1.6.100/org.eclipse.equinox.app-1.6.100.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[40] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.filesystem/1.9.400/org.eclipse.core.filesystem-1.9.400.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[41] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.text/3.12.100/org.eclipse.text-3.12.100.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[42] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.commands/3.10.200/org.eclipse.core.commands-3.10.200.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[43] = file:/C:/Users/Perum/.m2/repository/org/jsoup/jsoup/1.15.2/jsoup-1.15.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[44] = file:/C:/Users/Perum/.m2/repository/org/w3c/css/sac/1.3/sac-1.3.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] Number of foreign imports: 1
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] import: Entry[import  from realm ClassRealm[project>org.yaml:snakeyaml:2.8-SNAPSHOT, parent: ClassRealm[maven.api, parent: null]]]
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] -----------------------------------------------------
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo (DefaultBuildPluginManager.java:156)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:210)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:156)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:148)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:117)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:81)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build (SingleThreadedBuilder.java:56)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.LifecycleStarter.execute (LifecycleStarter.java:128)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:305)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:192)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.DefaultMaven.execute (DefaultMaven.java:105)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.cli.MavenCli.execute (MavenCli.java:972)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.cli.MavenCli.doMain (MavenCli.java:293)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.cli.MavenCli.main (MavenCli.java:196)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at sun.reflect.NativeMethodAccessorImpl.invoke0 (Native Method)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at sun.reflect.NativeMethodAccessorImpl.invoke (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at sun.reflect.DelegatingMethodAccessorImpl.invoke (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at java.lang.reflect.Method.invoke (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced (Launcher.java:282)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.launcher.Launcher.launch (Launcher.java:225)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode (Launcher.java:406)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.launcher.Launcher.main (Launcher.java:347)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] Caused by: org.apache.maven.plugin.PluginContainerException: Unable to load the mojo 'format' in the plugin 'net.revelc.code.formatter:formatter-maven-plugin:2.20.0' due to an API incompatibility: org.codehaus.plexus.component.repository.exception.ComponentLookupException: net/revelc/code/formatter/FormatterMojo has been compiled by a more recent version of the Java Runtime (class file version 55.0), this version of the Java Runtime only recognizes class file versions up to 52.0
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] -----------------------------------------------------
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] realm =    plugin>net.revelc.code.formatter:formatter-maven-plugin:2.20.0
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] strategy = org.codehaus.plexus.classworlds.strategy.SelfFirstStrategy
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[0] = file:/C:/Users/Perum/.m2/repository/net/revelc/code/formatter/formatter-maven-plugin/2.20.0/formatter-maven-plugin-2.20.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[1] = file:/C:/Users/Perum/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.13.3/jackson-annotations-2.13.3.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[2] = file:/C:/Users/Perum/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.13.3/jackson-core-2.13.3.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[3] = file:/C:/Users/Perum/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.13.3/jackson-databind-2.13.3.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[4] = file:/C:/Users/Perum/.m2/repository/com/google/guava/guava/31.1-jre/guava-31.1-jre.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[5] = file:/C:/Users/Perum/.m2/repository/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[6] = file:/C:/Users/Perum/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[7] = file:/C:/Users/Perum/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[8] = file:/C:/Users/Perum/.m2/repository/org/checkerframework/checker-qual/3.12.0/checker-qual-3.12.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[9] = file:/C:/Users/Perum/.m2/repository/com/google/errorprone/error_prone_annotations/2.11.0/error_prone_annotations-2.11.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[10] = file:/C:/Users/Perum/.m2/repository/com/google/j2objc/j2objc-annotations/1.3/j2objc-annotations-1.3.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[11] = file:/C:/Users/Perum/.m2/repository/commons-beanutils/commons-beanutils/1.9.4/commons-beanutils-1.9.4.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[12] = file:/C:/Users/Perum/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[13] = file:/C:/Users/Perum/.m2/repository/commons-collections/commons-collections/3.2.2/commons-collections-3.2.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[14] = file:/C:/Users/Perum/.m2/repository/net/revelc/code/formatter/jsdt-core/3.2.0/jsdt-core-3.2.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[15] = file:/C:/Users/Perum/.m2/repository/org/osgi/org.osgi.util.function/1.2.0/org.osgi.util.function-1.2.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[16] = file:/C:/Users/Perum/.m2/repository/org/osgi/osgi.annotation/8.1.0/osgi.annotation-8.1.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[17] = file:/C:/Users/Perum/.m2/repository/org/osgi/org.osgi.util.promise/1.2.0/org.osgi.util.promise-1.2.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[18] = file:/C:/Users/Perum/.m2/repository/org/osgi/org.osgi.service.prefs/1.1.2/org.osgi.service.prefs-1.1.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[19] = file:/C:/Users/Perum/.m2/repository/org/osgi/org.osgi.util.measurement/1.0.2/org.osgi.util.measurement-1.0.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[20] = file:/C:/Users/Perum/.m2/repository/org/osgi/org.osgi.util.position/1.0.1/org.osgi.util.position-1.0.1.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[21] = file:/C:/Users/Perum/.m2/repository/org/osgi/org.osgi.util.xml/1.0.2/org.osgi.util.xml-1.0.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[22] = file:/C:/Users/Perum/.m2/repository/net/revelc/code/formatter/xml-formatter/0.2.2/xml-formatter-0.2.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[23] = file:/C:/Users/Perum/.m2/repository/net/sourceforge/cssparser/cssparser/0.9.29/cssparser-0.9.29.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[24] = file:/C:/Users/Perum/.m2/repository/org/apache/commons/commons-digester3/3.2/commons-digester3-3.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[25] = file:/C:/Users/Perum/.m2/repository/cglib/cglib/2.2.2/cglib-2.2.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[26] = file:/C:/Users/Perum/.m2/repository/asm/asm/3.3.1/asm-3.3.1.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[27] = file:/C:/Users/Perum/.m2/repository/org/codehaus/plexus/plexus-resources/1.2.0/plexus-resources-1.2.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[28] = file:/C:/Users/Perum/.m2/repository/org/codehaus/plexus/plexus-utils/3.4.2/plexus-utils-3.4.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[29] = file:/C:/Users/Perum/.m2/repository/org/eclipse/jdt/org.eclipse.jdt.core/3.30.0/org.eclipse.jdt.core-3.30.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[30] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.resources/3.17.0/org.eclipse.core.resources-3.17.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[31] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.expressions/3.8.100/org.eclipse.core.expressions-3.8.100.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[32] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.runtime/3.25.0/org.eclipse.core.runtime-3.25.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[33] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.osgi/3.18.0/org.eclipse.osgi-3.18.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[34] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.equinox.common/3.16.100/org.eclipse.equinox.common-3.16.100.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[35] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.jobs/3.13.0/org.eclipse.core.jobs-3.13.0.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[36] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.equinox.registry/3.11.100/org.eclipse.equinox.registry-3.11.100.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[37] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.equinox.preferences/3.10.1/org.eclipse.equinox.preferences-3.10.1.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[38] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.contenttype/3.8.100/org.eclipse.core.contenttype-3.8.100.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[39] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.equinox.app/1.6.100/org.eclipse.equinox.app-1.6.100.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[40] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.filesystem/1.9.400/org.eclipse.core.filesystem-1.9.400.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[41] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.text/3.12.100/org.eclipse.text-3.12.100.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[42] = file:/C:/Users/Perum/.m2/repository/org/eclipse/platform/org.eclipse.core.commands/3.10.200/org.eclipse.core.commands-3.10.200.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[43] = file:/C:/Users/Perum/.m2/repository/org/jsoup/jsoup/1.15.2/jsoup-1.15.2.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] urls[44] = file:/C:/Users/Perum/.m2/repository/org/w3c/css/sac/1.3/sac-1.3.jar
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] Number of foreign imports: 1
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] import: Entry[import  from realm ClassRealm[project>org.yaml:snakeyaml:2.8-SNAPSHOT, parent: ClassRealm[maven.api, parent: null]]]
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] -----------------------------------------------------
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getConfiguredMojo (DefaultMavenPluginManager.java:551)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo (DefaultBuildPluginManager.java:124)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:210)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:156)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:148)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:117)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:81)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build (SingleThreadedBuilder.java:56)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.LifecycleStarter.execute (LifecycleStarter.java:128)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:305)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:192)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.DefaultMaven.execute (DefaultMaven.java:105)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.cli.MavenCli.execute (MavenCli.java:972)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.cli.MavenCli.doMain (MavenCli.java:293)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.cli.MavenCli.main (MavenCli.java:196)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at sun.reflect.NativeMethodAccessorImpl.invoke0 (Native Method)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at sun.reflect.NativeMethodAccessorImpl.invoke (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at sun.reflect.DelegatingMethodAccessorImpl.invoke (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at java.lang.reflect.Method.invoke (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced (Launcher.java:282)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.launcher.Launcher.launch (Launcher.java:225)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode (Launcher.java:406)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.launcher.Launcher.main (Launcher.java:347)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild] Caused by: java.lang.UnsupportedClassVersionError: net/revelc/code/formatter/FormatterMojo has been compiled by a more recent version of the Java Runtime (class file version 55.0), this version of the Java Runtime only recognizes class file versions up to 52.0
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at java.lang.ClassLoader.defineClass1 (Native Method)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at java.lang.ClassLoader.defineClass (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at java.security.SecureClassLoader.defineClass (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at java.net.URLClassLoader.defineClass (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at java.net.URLClassLoader.access$100 (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at java.net.URLClassLoader$1.run (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at java.net.URLClassLoader$1.run (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at java.security.AccessController.doPrivileged (Native Method)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at java.net.URLClassLoader.findClass (Unknown Source)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.realm.ClassRealm.loadClassFromSelf (ClassRealm.java:425)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.strategy.SelfFirstStrategy.loadClass (SelfFirstStrategy.java:42)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.realm.ClassRealm.unsynchronizedLoadClass (ClassRealm.java:271)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.realm.ClassRealm.loadClass (ClassRealm.java:247)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.classworlds.realm.ClassRealm.loadClass (ClassRealm.java:239)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.eclipse.sisu.space.URLClassSpace.loadClass (URLClassSpace.java:139)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.eclipse.sisu.space.NamedClass.load (NamedClass.java:46)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.eclipse.sisu.space.AbstractDeferredClass.get (AbstractDeferredClass.java:48)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.ProviderInternalFactory.provision (ProviderInternalFactory.java:85)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.InternalFactoryToInitializableAdapter.provision (InternalFactoryToInitializableAdapter.java:57)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.ProviderInternalFactory$1.call (ProviderInternalFactory.java:66)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision (ProvisionListenerStackCallback.java:112)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision (ProvisionListenerStackCallback.java:127)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.ProvisionListenerStackCallback.provision (ProvisionListenerStackCallback.java:66)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.ProviderInternalFactory.circularGet (ProviderInternalFactory.java:61)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.InternalFactoryToInitializableAdapter.get (InternalFactoryToInitializableAdapter.java:47)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at com.google.inject.internal.InjectorImpl$1.get (InjectorImpl.java:1050)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.eclipse.sisu.inject.Guice4$1.get (Guice4.java:162)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.eclipse.sisu.inject.LazyBeanEntry.getValue (LazyBeanEntry.java:81)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.eclipse.sisu.plexus.LazyPlexusBean.getValue (LazyPlexusBean.java:51)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.DefaultPlexusContainer.lookup (DefaultPlexusContainer.java:263)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.codehaus.plexus.DefaultPlexusContainer.lookup (DefaultPlexusContainer.java:255)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getConfiguredMojo (DefaultMavenPluginManager.java:520)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo (DefaultBuildPluginManager.java:124)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:210)
+[2026-12-02 21:53:29] [build-stdout] [2026-12-02 21:53:29] [autobuild]     at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:156)
+[2026-12-02 21:53:30] [build-stdout] [2026-12-02 21:53:30] [ERROR] Spawned process exited abnormally (code 1; tried to run: [C:\Users\Perum\Downloads\codeql-win64\codeql\tools\win64\runner.exe, cmd.exe, /C, type, NUL, &&, E:\SnakeYAML\snakeyaml\.\mvnw.cmd, clean, package, -f, pom.xml, -B, -V, -e, -Dfindbugs.skip, -Dcheckstyle.skip, -Dpmd.skip=true, -Dspotbugs.skip, -Denforcer.skip, -Dmaven.javadoc.skip, -DskipTests, -Dmaven.test.skip.exec, -Dlicense.skip=true, -Drat.skip=true, -Dspotless.check.skip=true])
+[2026-12-02 21:53:30] [ERROR] Spawned process exited abnormally (code 1; tried to run: [C:\Users\Perum\Downloads\codeql-win64\codeql\tools\win64\tracer.exe, C:\Users\Perum\Downloads\codeql-win64\codeql\tools\win64\runner.exe, cmd.exe, /C, type, NUL, &&, C:\Users\Perum\Downloads\codeql-win64\codeql\java\tools\autobuild.cmd])
+[2026-12-02 21:53:30] Exception caught at top level: Exit status 1 from command: [C:\Users\Perum\Downloads\codeql-win64\codeql\tools\win64\runner.exe, cmd.exe, /C, type, NUL, &&, C:\Users\Perum\Downloads\codeql-win64\codeql\java\tools\autobuild.cmd]
+                      com.semmle.cli2.Commandline.executeAndCheckResult(Commandline.java:170)
+                      com.semmle.cli2.Commandline.runWithoutReturn(Commandline.java:123)
+                      com.semmle.cli2.database.DatabaseProcessCommandCommon.executeSubcommand(DatabaseProcessCommandCommon.java:228)
+                      com.semmle.cli2.database.TraceCommandCommand.executeSubcommand(TraceCommandCommand.java:126)
+                      com.semmle.cli2.picocli.SubcommandCommon.lambda$executeSubcommandWithMessages$5(SubcommandCommon.java:890)
+                      com.semmle.cli2.picocli.SubcommandCommon.withCompilationMessages(SubcommandCommon.java:447)
+                      com.semmle.cli2.picocli.SubcommandCommon.executeSubcommandWithMessages(SubcommandCommon.java:888)
+                      com.semmle.cli2.picocli.PlumbingRunner.run(PlumbingRunner.java:123)
+                      com.semmle.cli2.picocli.SubcommandCommon.runPlumbingInProcess(SubcommandCommon.java:202)
+                      com.semmle.cli2.database.CreateCommand.executeSubcommand(CreateCommand.java:189)
+                      com.semmle.cli2.picocli.SubcommandCommon.lambda$executeSubcommandWithMessages$5(SubcommandCommon.java:890)
+                      com.semmle.cli2.picocli.SubcommandCommon.withCompilationMessages(SubcommandCommon.java:447)
+                      com.semmle.cli2.picocli.SubcommandCommon.executeSubcommandWithMessages(SubcommandCommon.java:888)
+                      com.semmle.cli2.picocli.SubcommandCommon.toplevelMain(SubcommandCommon.java:781)
+                      com.semmle.cli2.picocli.SubcommandCommon.call(SubcommandCommon.java:760)
+                      com.semmle.cli2.picocli.SubcommandMaker.runMain(SubcommandMaker.java:238)
+                      com.semmle.cli2.picocli.SubcommandMaker.runMain(SubcommandMaker.java:259)
+                      com.semmle.cli2.CodeQL.main(CodeQL.java:113)

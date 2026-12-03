@@ -1,0 +1,24 @@
+[2026-12-02 21:13:42] This is codeql database interpret-results E:\SnakeYAML\database C:\Users\Perum\.codeql\packages\codeql\java-queries\1.12.2\Security `.ql`java\jump-to-definition`.qls` --format=csv --output=snakeYAML-repo-db.csv
+[2026-12-02 21:13:42] Log file was started late.
+[2026-12-02 21:13:42] Calling plumbing command: codeql resolve queries --qlconfig-file=E:\SnakeYAML\snakeyaml\qlconfig.yml --format=json -- C:\Users\Perum\.codeql\packages\codeql\java-queries\1.12.2\Security `.ql`java\jump-to-definition`.qls`
+[2026-12-02 21:13:42] [PROGRESS] resolve queries> Recording pack reference codeql/java-queries at C:\Users\Perum\.codeql\packages\codeql\java-queries\1.12.2.
+[2026-12-02 21:13:42] [SPAMMY] resolve queries> Scanning for QL files at C:\Users\Perum\.codeql\packages\codeql\java-queries\1.12.2\Security.
+[2026-12-02 21:13:42] [SPAMMY] resolve queries> Found 122 QL files in C:\Users\Perum\.codeql\packages\codeql\java-queries\1.12.2\Security.
+[2026-12-02 21:13:42] Exception caught at top level: `.ql`java\jump-to-definition`.qls` is not a .ql file, .qls file, a directory, or a query pack specification.
+                      com.semmle.cli2.resolve.ResolveQueriesCommand.resolveQuerySpecifier(ResolveQueriesCommand.java:306)
+                      com.semmle.cli2.resolve.ResolveQueriesCommand.executeJSON(ResolveQueriesCommand.java:212)
+                      com.semmle.cli2.resolve.ResolveQueriesCommand.executeJSON(ResolveQueriesCommand.java:68)
+                      com.semmle.cli2.picocli.SimpleJsonSubcommand.executeInsistingOnJSONWithExistingMessages(SimpleJsonSubcommand.java:121)
+                      com.semmle.cli2.picocli.SubcommandCommon.withCompilationMessages(SubcommandCommon.java:447)
+                      com.semmle.cli2.picocli.SimpleJsonSubcommand.executeInsistingOnJSON(SimpleJsonSubcommand.java:110)
+                      com.semmle.cli2.picocli.PlumbingRunner.call(PlumbingRunner.java:61)
+                      com.semmle.cli2.picocli.SubcommandCommon.callPlumbingInProcess(SubcommandCommon.java:171)
+                      com.semmle.cli2.database.InterpretResultsCommand.executeSubcommand(InterpretResultsCommand.java:196)
+                      com.semmle.cli2.picocli.SubcommandCommon.lambda$executeSubcommandWithMessages$5(SubcommandCommon.java:890)
+                      com.semmle.cli2.picocli.SubcommandCommon.withCompilationMessages(SubcommandCommon.java:447)
+                      com.semmle.cli2.picocli.SubcommandCommon.executeSubcommandWithMessages(SubcommandCommon.java:888)
+                      com.semmle.cli2.picocli.SubcommandCommon.toplevelMain(SubcommandCommon.java:781)
+                      com.semmle.cli2.picocli.SubcommandCommon.call(SubcommandCommon.java:760)
+                      com.semmle.cli2.picocli.SubcommandMaker.runMain(SubcommandMaker.java:238)
+                      com.semmle.cli2.picocli.SubcommandMaker.runMain(SubcommandMaker.java:259)
+                      com.semmle.cli2.CodeQL.main(CodeQL.java:113)

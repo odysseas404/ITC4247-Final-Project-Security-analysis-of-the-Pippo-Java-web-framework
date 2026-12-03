@@ -1,0 +1,14 @@
+[2026-12-02 21:22:14] This is codeql database analyze --threads 16 E:\SnakeYAML\database java-security-and-quality.qls --format=csv --output=snakeYAML-repo-db.csv
+[2026-12-02 21:22:14] Log file was started late.
+[2026-12-02 21:22:14] [PROGRESS] database analyze> Running queries.
+[2026-12-02 21:22:14] Running plumbing command: codeql database run-queries --evaluator-log-level=5 --threads=16 --warnings=show --qlconfig-file=E:\SnakeYAML\snakeyaml\qlconfig.yml --dynamic-join-order-mode=none --no-rerun -- E:\SnakeYAML\database java-security-and-quality.qls
+[2026-12-02 21:22:14] Calling plumbing command: codeql resolve ram --dataset=E:\SnakeYAML\database\db-java --format=json
+[2026-12-02 21:22:14] Plumbing command codeql resolve ram completed:
+                      [
+                        "-J-Xmx1215M"
+                      ]
+[2026-12-02 21:22:14] Spawning plumbing command: execute queries -J-Xmx1215M --verbosity=progress --logdir=E:\SnakeYAML\database\log --evaluator-log-level=5 --threads=16 --warnings=show --qlconfig-file=E:\SnakeYAML\snakeyaml\qlconfig.yml --dynamic-join-order-mode=none --no-rerun --output=E:\SnakeYAML\database\results -- E:\SnakeYAML\database\db-java java-security-and-quality.qls
+[2026-12-02 21:22:16] [ERROR] Spawned process exited abnormally (code 2; tried to run: [C:\Users\Perum\Downloads\codeql-win64\codeql\tools\win64\java\bin\java.exe, -Dsun.misc.unsafe.memory.access=allow, -Xlog:all=off:stdout, -Xlog:all=warning:stderr, -XX:+DisplayVMOutputToStderr, -Xmx1215M, "-Djava.library.path=C:\Users\Perum\Downloads\codeql-win64\codeql\tools\win64\java\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\VMware\VMware Workstation\bin\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Git\cmd;C:\Users\Perum\AppData\Local\Programs\Python\Launcher\;C:\Users\Perum\AppData\Local\Microsoft\WindowsApps;C:\Users\Perum\.dotnet\tools;C:\Users\Perum\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Perum\Downloads\codeql-win64\codeql;.", -cp, C:\Users\Perum\Downloads\codeql-win64\codeql\tools\codeql.jar, com.semmle.cli2.CodeQL, env_argv, execute, queries, -J-Xmx1215M, _, _, _, _, _, _, _, --no-rerun, _, --, _, java-security-and-quality.qls])
+[2026-12-02 21:22:16] Plumbing command codeql execute queries terminated with status 2.
+[2026-12-02 21:22:16] Plumbing command codeql database run-queries completed with status 2.
+[2026-12-02 21:22:16] Exiting with code 2

@@ -1,0 +1,23 @@
+[2026-12-02 21:03:44] This is codeql database analyze E:\SnakeYAML\database C:\Users\Perum\.codeql\packages\codeql\java-queries\1.12.2\Security --format=csv --output=\snakeYAML-repo-db.csv --ram=4096
+[2026-12-02 21:03:44] Log file was started late.
+[2026-12-02 21:03:45] [PROGRESS] database analyze> Running queries.
+[2026-12-02 21:03:45] Running plumbing command: codeql database run-queries --evaluator-log-level=5 --ram=4096 --warnings=show --qlconfig-file=E:\SnakeYAML\snakeyaml\qlconfig.yml --dynamic-join-order-mode=none --no-rerun -- E:\SnakeYAML\database C:\Users\Perum\.codeql\packages\codeql\java-queries\1.12.2\Security
+[2026-12-02 21:03:45] Calling plumbing command: codeql resolve ram --dataset=E:\SnakeYAML\database\db-java --ram=4096 --format=json
+[2026-12-02 21:03:45] Plumbing command codeql resolve ram completed:
+                      [
+                        "-J-Xmx1800M",
+                        "--off-heap-ram=1389"
+                      ]
+[2026-12-02 21:03:45] Spawning plumbing command: execute queries -J-Xmx1800M --off-heap-ram=1389 --verbosity=progress --logdir=E:\SnakeYAML\database\log --evaluator-log-level=5 --warnings=show --qlconfig-file=E:\SnakeYAML\snakeyaml\qlconfig.yml --dynamic-join-order-mode=none --no-rerun --output=E:\SnakeYAML\database\results -- E:\SnakeYAML\database\db-java C:\Users\Perum\.codeql\packages\codeql\java-queries\1.12.2\Security
+[2026-12-02 21:06:07] Plumbing command codeql execute queries terminated with status 0.
+[2026-12-02 21:06:07] Plumbing command codeql database run-queries completed with status 0.
+[2026-12-02 21:06:07] [PROGRESS] database analyze> Interpreting results.
+[2026-12-02 21:06:07] Calling plumbing command: codeql resolve ram --ram=4096 --off-heap-ram=0 --format=json
+[2026-12-02 21:06:07] Plumbing command codeql resolve ram completed:
+                      [
+                        "-J-Xmx2874M"
+                      ]
+[2026-12-02 21:06:07] Spawning plumbing command: database interpret-results -J-Xmx2874M --verbosity=progress --logdir=E:\SnakeYAML\database\log --format=csv -o=E:\snakeYAML-repo-db.csv --max-paths=4 --csv-location-format=line-column --print-diagnostics-summary --print-metrics-summary --qlconfig-file=E:\SnakeYAML\snakeyaml\qlconfig.yml -- E:\SnakeYAML\database C:\Users\Perum\.codeql\packages\codeql\java-queries\1.12.2\Security
+[2026-12-02 21:06:20] [ERROR] Spawned process exited abnormally (code 2; tried to run: [C:\Users\Perum\Downloads\codeql-win64\codeql\tools\win64\java\bin\java.exe, -Dsun.misc.unsafe.memory.access=allow, -Xlog:all=off:stdout, -Xlog:all=warning:stderr, -XX:+DisplayVMOutputToStderr, -Xmx2874M, "-Djava.library.path=C:\Users\Perum\Downloads\codeql-win64\codeql\tools\win64\java\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\VMware\VMware Workstation\bin\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Git\cmd;C:\Users\Perum\AppData\Local\Programs\Python\Launcher\;C:\Users\Perum\AppData\Local\Microsoft\WindowsApps;C:\Users\Perum\.dotnet\tools;C:\Users\Perum\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Perum\Downloads\codeql-win64\codeql;.", -cp, C:\Users\Perum\Downloads\codeql-win64\codeql\tools\codeql.jar, com.semmle.cli2.CodeQL, env_argv, database, interpret-results, -J-Xmx2874M, _, _, _, _, _, _, --print-diagnostics-summary, --print-metrics-summary, _, --, _, _])
+[2026-12-02 21:06:20] Plumbing command codeql database interpret-results terminated with status 2.
+[2026-12-02 21:06:20] Exiting with code 2
